@@ -28,6 +28,7 @@ dependencies:
     - field_group
     - link
     - text
+    - user
 third_party_settings:
   field_group:
     group_ai:
