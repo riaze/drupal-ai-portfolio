@@ -19,17 +19,19 @@ nothing left from the old portfolio site.
    Markdown importer; this also refreshes composer.lock for the new name)
 3. From the repo root: `make setup` (fresh install from config/sync)
 4. `make lint && make test && make config-check`
-5. Install the Phase 0 modules, then `make export-config`:
+5. (Moved to Phase 1, task 1) Install the base modules, then `make export-config`:
    `ddev composer require drupal/ai drupal/ai_provider_anthropic drupal/search_api drupal/facets`
    `ddev drush en ai ai_provider_anthropic search_api search_api_db facets -y`
    (Key and Admin Toolbar are already installed. Do not add an API key yet.)
 6. Push the branch and open a PR; CI must be green.
 
 ## Gate 0 acceptance
-- [ ] Fresh clone + `make setup` works in under 15 minutes
-- [ ] `ddev drush status` healthy, front page and /en load with the
+- [x] Fresh clone + `make setup` works in under 15 minutes
+- [x] `ddev drush status` healthy, front page and /en load with the
       tenderpilot theme
-- [ ] `make lint`, `make test`, `make config-check` pass; CI green on the PR
+- [x] `make lint`, `make test`, `make config-check` pass; CI green on the PR
 - [ ] No secret in the repo (`make secrets-scan`)
-- [ ] GitHub repo renamed `tenderpilot-ai` (Settings > General), then
+- [x] GitHub repo renamed `tenderpilot-ai` (Settings > General), then
       `git remote set-url origin https://github.com/riaze/tenderpilot-ai.git`
+
+Gate 0 closed 2026-11-30 (merged as PR #3). Secret scan and CI result confirmed by the client.
