@@ -1,0 +1,21 @@
+uuid: e4bdcbe5-0a97-4085-9105-94390d25dc96
+langcode: fr
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_deadline
+    - node.type.tender
+  module:
+    - datetime
+id: node.tender.field_deadline
+field_name: field_deadline
+entity_type: node
+bundle: tender
+label: 'Date limite de réponse'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

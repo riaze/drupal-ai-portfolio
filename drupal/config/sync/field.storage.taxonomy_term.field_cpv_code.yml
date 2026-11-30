@@ -1,0 +1,21 @@
+uuid: a34e7550-6aae-4a1d-922c-ec9640ea4f40
+langcode: fr
+status: true
+dependencies:
+  module:
+    - taxonomy
+id: taxonomy_term.field_cpv_code
+field_name: field_cpv_code
+entity_type: taxonomy_term
+type: string
+settings:
+  max_length: 16
+  case_sensitive: false
+  is_ascii: false
+module: core
+locked: false
+cardinality: 1
+translatable: false
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

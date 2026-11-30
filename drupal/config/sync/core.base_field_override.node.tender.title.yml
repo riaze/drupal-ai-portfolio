@@ -1,0 +1,18 @@
+uuid: 82a6d311-33c1-458d-b70a-61f598e2fba1
+langcode: fr
+status: true
+dependencies:
+  config:
+    - node.type.tender
+id: node.tender.title
+field_name: title
+entity_type: node
+bundle: tender
+label: Intitulé
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

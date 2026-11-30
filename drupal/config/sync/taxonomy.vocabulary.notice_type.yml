@@ -1,0 +1,9 @@
+uuid: b4b1f61d-6362-4acf-a054-a37ca257388e
+langcode: fr
+status: true
+dependencies: {  }
+name: "Type d'avis"
+vid: notice_type
+description: "Nature de l'avis BOAMP (avis de marché, avis d'attribution, rectificatif…)."
+weight: 0
+new_revision: false

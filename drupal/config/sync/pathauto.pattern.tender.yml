@@ -1,0 +1,23 @@
+uuid: f07ed256-42e6-4400-9b40-7cca2321b65f
+langcode: fr
+status: true
+dependencies:
+  config:
+    - node.type.tender
+  module:
+    - node
+id: tender
+label: "Appels d'offres"
+type: 'canonical_entities:node'
+pattern: '/appels-offres/[node:title]'
+selection_criteria:
+  41cfa844-394f-4c8c-8400-1e0e17e2a145:
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: node
+    bundles:
+      tender: tender
+selection_logic: and
+weight: 0
+relationships: {  }

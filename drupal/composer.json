@@ -18,6 +18,7 @@
         "drupal/core-recipe-unpack": "^11.4",
         "drupal/core-recommended": "^11.4",
         "drupal/facets": "^3.0",
+        "drupal/field_group": "^4.0",
         "drupal/honeypot": "^2.2",
         "drupal/key": "^1.23",
         "drupal/metatag": "^2.2",

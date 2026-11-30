@@ -1,0 +1,19 @@
+uuid: 0056ea82-f7c5-4eff-8e02-3802c2b67f4f
+langcode: fr
+status: true
+dependencies:
+  module:
+    - node
+    - text
+id: node.field_ai_summary
+field_name: field_ai_summary
+entity_type: node
+type: text_long
+settings: {  }
+module: text
+locked: false
+cardinality: 1
+translatable: false
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

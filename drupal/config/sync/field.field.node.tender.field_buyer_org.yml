@@ -1,0 +1,19 @@
+uuid: 49ceea3c-8d6a-43c5-8eff-1a77d90bb591
+langcode: fr
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_buyer_org
+    - node.type.tender
+id: node.tender.field_buyer_org
+field_name: field_buyer_org
+entity_type: node
+bundle: tender
+label: Acheteur
+description: "Nom de l'organisation acheteuse uniquement, jamais d'une personne."
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

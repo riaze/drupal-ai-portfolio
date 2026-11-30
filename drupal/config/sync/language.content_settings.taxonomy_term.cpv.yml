@@ -1,0 +1,16 @@
+uuid: d75ff566-a3c6-45d7-80d2-fc7ed57fe671
+langcode: fr
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.cpv
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: false
+id: taxonomy_term.cpv
+target_entity_type_id: taxonomy_term
+target_bundle: cpv
+default_langcode: site_default
+language_alterable: false

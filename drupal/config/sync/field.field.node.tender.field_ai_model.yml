@@ -1,0 +1,19 @@
+uuid: c1f36ccb-df13-4be4-bedf-104d2a9564e5
+langcode: fr
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ai_model
+    - node.type.tender
+id: node.tender.field_ai_model
+field_name: field_ai_model
+entity_type: node
+bundle: tender
+label: 'Modèle utilisé'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

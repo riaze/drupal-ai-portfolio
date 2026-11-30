@@ -1,0 +1,19 @@
+uuid: 6c6d0054-4d7f-4098-82a9-e1d85126189e
+langcode: fr
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ai_technologies
+    - node.type.tender
+id: node.tender.field_ai_technologies
+field_name: field_ai_technologies
+entity_type: node
+bundle: tender
+label: Technologies
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

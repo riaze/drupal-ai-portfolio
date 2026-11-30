@@ -1,0 +1,20 @@
+uuid: c14102fa-771c-482c-8e14-4a7ff5a0dcfe
+langcode: fr
+status: true
+dependencies:
+  module:
+    - node
+id: node.field_estimated_value
+field_name: field_estimated_value
+entity_type: node
+type: decimal
+settings:
+  precision: 14
+  scale: 2
+module: core
+locked: false
+cardinality: 1
+translatable: false
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

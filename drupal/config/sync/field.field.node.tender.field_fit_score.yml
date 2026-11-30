@@ -1,0 +1,23 @@
+uuid: c925232b-6d09-4b45-8dd6-207108266b18
+langcode: fr
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_fit_score
+    - node.type.tender
+id: node.tender.field_fit_score
+field_name: field_fit_score
+entity_type: node
+bundle: tender
+label: "Score d'adéquation"
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: 0
+  max: 100
+  prefix: ''
+  suffix: ' / 100'
+field_type: integer

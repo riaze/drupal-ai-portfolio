@@ -1,0 +1,13 @@
+name: 'TenderPilot Core'
+type: module
+description: 'Tender data model rules that configuration cannot express (unique notice ID, field names).'
+package: TenderPilot
+# 11.1 is the first release that discovers #[Hook] classes in src/Hook.
+core_version_requirement: ^11.1
+dependencies:
+  - drupal:datetime
+  - drupal:link
+  - drupal:node
+  - drupal:options
+  - drupal:taxonomy
+  - drupal:text

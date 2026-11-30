@@ -1,0 +1,16 @@
+uuid: 09bce895-fb42-4d9f-9adb-c78d61d7623e
+langcode: fr
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.department
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: false
+id: taxonomy_term.department
+target_entity_type_id: taxonomy_term
+target_bundle: department
+default_langcode: site_default
+language_alterable: false

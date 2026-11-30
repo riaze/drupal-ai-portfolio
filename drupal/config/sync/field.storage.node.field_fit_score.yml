@@ -1,0 +1,20 @@
+uuid: 585a0c2f-cfae-4c93-96af-81b333b8b9a6
+langcode: fr
+status: true
+dependencies:
+  module:
+    - node
+id: node.field_fit_score
+field_name: field_fit_score
+entity_type: node
+type: integer
+settings:
+  unsigned: true
+  size: tiny
+module: core
+locked: false
+cardinality: 1
+translatable: false
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

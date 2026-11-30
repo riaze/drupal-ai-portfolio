@@ -1,0 +1,9 @@
+uuid: a3d8cc7a-6203-4ae7-a5f1-c6a52d0d2b8c
+langcode: fr
+status: true
+dependencies: {  }
+name: Département
+vid: department
+description: "Départements du lieu d'exécution."
+weight: 0
+new_revision: false

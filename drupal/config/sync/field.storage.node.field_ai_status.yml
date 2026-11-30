@@ -1,0 +1,30 @@
+uuid: 3d9fa660-ea93-4300-adfb-773fc65b4b40
+langcode: fr
+status: true
+dependencies:
+  module:
+    - node
+    - options
+id: node.field_ai_status
+field_name: field_ai_status
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: pending
+      label: 'En attente'
+    -
+      value: done
+      label: Terminée
+    -
+      value: failed
+      label: Échec
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: false
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false
