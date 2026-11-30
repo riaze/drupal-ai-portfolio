@@ -246,7 +246,7 @@ Three items need a client decision before Phase 2; the rest have a planned fallb
 
 ## 11. Decision log and change requests
 
-Seven decisions are recorded; the change request table is empty and starts at version 0.2.
+Eight decisions are recorded; the change request table is empty and starts at version 0.2.
 
 **Decision log**
 
@@ -259,6 +259,7 @@ Seven decisions are recorded; the change request table is empty and starts at ve
 | 2026-11-30 | Design must stay RAG-ready; RAG itself is a later phase | Client |
 | 2026-11-30 | Project name: TenderPilot AI. This spec is v1; roadmap-tenderpilot.md is the long-term vision | Client |
 | 2026-11-30 | Drupal 11 (existing site already on 11.4, PHP 8.3) | PM |
+| 2026-11-30 | Database: MariaDB 11.8 (MySQL-compatible), not PostgreSQL. This overrides the PostgreSQL line in roadmap-tenderpilot.md. A vector store for RAG (e.g. pgvector) can be added later as a separate service | Client |
 
 **Change requests**
 
