@@ -1,6 +1,6 @@
 {
-    "name": "riaze/drupal-ai-portfolio",
-    "description": "Drupal 11 site of a French/English Drupal and AI integration portfolio",
+    "name": "riaze/tenderpilot-ai",
+    "description": "TenderPilot AI: Drupal 11 application that imports French public IT tenders (BOAMP open data) and enriches them with Claude",
     "type": "project",
     "license": "GPL-2.0-or-later",
     "repositories": [

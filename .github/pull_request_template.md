@@ -21,4 +21,4 @@
 
 ## How to test
 
-<!-- Steps a reviewer can follow, e.g. `make setup && make import-content`, then visit /contact. -->
+<!-- Steps a reviewer can follow, e.g. `make setup`, then visit the changed page. -->

@@ -1,0 +1,15 @@
+name: TenderPilot
+type: theme
+description: 'Lightweight, accessible theme for TenderPilot AI: no framework, no web fonts, no JavaScript, light and dark color schemes.'
+package: TenderPilot
+core_version_requirement: ^11
+base theme: false
+libraries:
+  - tenderpilot/global
+regions:
+  header: 'Header'
+  highlighted: 'Highlighted'
+  content: 'Content'
+  footer: 'Footer'
+'interface translation project': tenderpilot
+'interface translation server pattern': themes/custom/tenderpilot/translations/%language.po

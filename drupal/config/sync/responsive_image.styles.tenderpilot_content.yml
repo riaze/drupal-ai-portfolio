@@ -1,0 +1,25 @@
+uuid: a486604e-2784-4bcc-b10d-cc4f7290687c
+langcode: fr
+status: true
+dependencies:
+  config:
+    - image.style.tenderpilot_1280w
+    - image.style.tenderpilot_1920w
+    - image.style.tenderpilot_640w
+    - image.style.tenderpilot_960w
+id: tenderpilot_content
+label: 'Contenu pleine largeur'
+image_style_mappings:
+  -
+    image_mapping_type: sizes
+    image_mapping:
+      sizes: '(min-width: 64rem) 60rem, calc(100vw - 2rem)'
+      sizes_image_styles:
+        tenderpilot_640w: tenderpilot_640w
+        tenderpilot_960w: tenderpilot_960w
+        tenderpilot_1280w: tenderpilot_1280w
+        tenderpilot_1920w: tenderpilot_1920w
+    breakpoint_id: responsive_image.viewport_sizing
+    multiplier: 1x
+breakpoint_group: responsive_image
+fallback_image_style: tenderpilot_960w
