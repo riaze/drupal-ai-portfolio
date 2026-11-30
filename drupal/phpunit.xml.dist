@@ -19,7 +19,7 @@
     <ini name="error_reporting" value="32767"/>
     <ini name="memory_limit" value="-1"/>
     <!-- Kernel tests use a throwaway SQLite database unless SIMPLETEST_DB is set. -->
-    <env name="SIMPLETEST_DB" value="sqlite://localhost//tmp/portfolio-tests.sqlite" force="false"/>
+    <env name="SIMPLETEST_DB" value="sqlite://localhost//tmp/tenderpilot-tests.sqlite" force="false"/>
     <env name="SIMPLETEST_BASE_URL" value="http://localhost" force="false"/>
     <env name="SYMFONY_DEPRECATIONS_HELPER" value="max[self]=0" force="false"/>
   </php>

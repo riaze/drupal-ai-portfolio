@@ -7,7 +7,7 @@
 # measured meaningfully: draft pages answer 403 to anonymous visitors.
 set -euo pipefail
 
-BASE_URL="${1:-https://drupal-ai-portfolio.ddev.site}"
+BASE_URL="${1:-https://tenderpilot.ddev.site}"
 LIGHTHOUSE_VERSION="13.6.0"
 OUT_DIR="reports/lighthouse"
 PAGES=("/" "/en" "/a-propos" "/mentions-legales" "/en/privacy-policy" "/services" "/contact")

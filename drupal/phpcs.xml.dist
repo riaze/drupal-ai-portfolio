@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- PHP_CodeSniffer: Drupal and DrupalPractice standards on custom code. -->
-<ruleset name="portfolio">
+<ruleset name="tenderpilot">
   <description>Drupal coding standards for the custom modules, the theme and settings.php.</description>
 
   <file>web/modules/custom</file>

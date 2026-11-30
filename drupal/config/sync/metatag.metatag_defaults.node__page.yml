@@ -5,4 +5,4 @@ dependencies: {  }
 id: node__page
 label: 'Contenu : Page'
 tags:
-  description: '[node:portfolio_description]'
+  description: '[node:summary]'
