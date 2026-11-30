@@ -1,7 +1,9 @@
 links:
-- path: /contact
-  priority: '0.5'
-  changefreq: weekly
-- path: /
-  priority: '1.0'
-  changefreq: weekly
+  -
+    path: /contact
+    priority: '0.5'
+    changefreq: weekly
+  -
+    path: /
+    priority: '1.0'
+    changefreq: weekly
