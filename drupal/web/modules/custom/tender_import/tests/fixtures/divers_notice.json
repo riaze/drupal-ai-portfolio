@@ -1,0 +1,60 @@
+{
+  "idweb": "26-108863",
+  "id": "26_108863",
+  "contractfolderid": null,
+  "objet": "ÉVOLUTIONS SUR L’APPLICATION MOBILE SYTGEOMAPPER ET L’API DE FONCTIONS CARTOGRAPHIQUES ASSOCIÉE",
+  "filename": "26-108863",
+  "famille": "DIVERS",
+  "code_departement": [
+    "60"
+  ],
+  "code_departement_prestation": null,
+  "famille_libelle": "Divers",
+  "dateparution": "2026-11-09",
+  "datefindiffusion": "2026-11-19",
+  "datelimitereponse": null,
+  "nomacheteur": "INERIS",
+  "titulaire": null,
+  "perimetre": "AUTRE",
+  "type_procedure": null,
+  "soustype_procedure": null,
+  "procedure_libelle": "Procédure NC",
+  "procedure_categorise": "/",
+  "nature": "RECTIFICATIF",
+  "sousnature": null,
+  "nature_libelle": "Rectificatif",
+  "sousnature_libelle": "Rectificatif",
+  "nature_categorise": "rectificatif/standard",
+  "nature_categorise_libelle": "Rectificatif/",
+  "criteres": [
+    "sociaux",
+    "environnementaux"
+  ],
+  "marche_public_simplifie": null,
+  "marche_public_simplifie_label": null,
+  "etat": "RECTIFICATIF",
+  "descripteur_code": [
+    "163"
+  ],
+  "dc": [
+    "163"
+  ],
+  "descripteur_libelle": [
+    "Informatique (prestations de services)"
+  ],
+  "type_marche": [
+    "FOURNITURES"
+  ],
+  "type_marche_facette": [
+    "Fournitures"
+  ],
+  "type_avis": null,
+  "annonce_lie": [
+    "26-107006"
+  ],
+  "annonces_anterieures": null,
+  "source_schema": "3.2.5",
+  "gestion": "{\"REFERENCE\": {\"IDWEB\": \"26-108863\", \"TYPE_AVIS\": {\"FAMILLE\": {\"DIVERS\": \"\"}, \"PERIMETRE\": {\"AUTRE\": \"DIVERS\"}, \"NATURE\": {\"RECTIFICATIF\": \"\"}, \"STATUT\": {\"RECTIFICATIF\": \"\"}}, \"ANNONCE_ANTERIEUR\": {\"IDWEB\": \"26-107006\"}}, \"INDEXATION\": {\"SCHEMA\": \"3.2.5\", \"NOMORGANISME\": \"INERIS\", \"DATE_PUBLICATION\": \"2026-11-09\", \"DATE_FIN_DIFFUSION\": \"2026-11-19\", \"DESCRIPTEURS\": {\"DESCRIPTEUR\": {\"CODE\": \"163\", \"LIBELLE\": \"Informatique (prestations de services)\"}}, \"NATURE_MARCHE\": {\"FOURNITURES\": \"\"}, \"CRITERES_SOCIAUX_ENV\": {\"SOCIAUX\": \"\", \"ENVIRONNEMENTAUX\": \"\"}, \"DEP_PUBLICATION\": \"60\", \"RESUME_OBJET\": \"ÉVOLUTIONS SUR L’APPLICATION MOBILE SYTGEOMAPPER ET L’API DE FONCTIONS CARTOGRAPHIQUES ASSOCIÉE\"}}",
+  "donnees": "{\"DIVERS\": {\"organisme\": {\"nom\": \"Jeanne Exemple\", \"mel\": \"contact@example.invalid\", \"tel\": \"+33 1 00 00 00 00\"}, \"rectificatif\": {\"avisInitial\": {\"idWeb\": \"26-107006\", \"datePublication\": \"2026-11-04\"}, \"description\": {\"natureMarche\": {\"fournitures\": \"\"}, \"CPV\": {\"objetPrincipal\": {\"classPrincipale\": \"72262000\"}}}, \"objet\": \"ÉVOLUTIONS SUR L’APPLICATION MOBILE SYTGEOMAPPER ET L’API DE FONCTIONS CARTOGRAPHIQUES ASSOCIÉE\", \"lieuExecutionLivraison\": {\"voie\": {\"num\": \"2\", \"typevoie\": \"Parc technologique alata\", \"nomvoie\": \"Parc technologique alata\"}, \"cp\": \"60550\", \"ville\": \"VERNEUIL EN HALATTE\"}, \"typeProcedure\": \"\", \"infosRectif\": {\"rubrique\": \"date de remise des plis \", \"auLieuDe\": \"19 novembre 2026 à 14h00\", \"lire\": \"14 novembre 2026 à 14h00\"}}}}",
+  "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-108863"
+}

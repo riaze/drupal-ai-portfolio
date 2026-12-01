@@ -1,0 +1,60 @@
+{
+  "idweb": "26-110560",
+  "id": "26_110560",
+  "contractfolderid": null,
+  "objet": "Souscription de services de télétransmission « Actes » - Relance",
+  "filename": "26-110560",
+  "famille": "FNS",
+  "code_departement": [
+    "50"
+  ],
+  "code_departement_prestation": null,
+  "famille_libelle": "Marchés entre 90 k€ et seuils européens",
+  "dateparution": "2026-11-13",
+  "datefindiffusion": "2026-12-04",
+  "datelimitereponse": "2026-12-04T12:00:00+00:00",
+  "nomacheteur": "Sm Manche Numérique",
+  "titulaire": null,
+  "perimetre": "FNSimple",
+  "type_procedure": "OUVERT",
+  "soustype_procedure": null,
+  "procedure_libelle": "Procédure Ouverte",
+  "procedure_categorise": "OUVERT/",
+  "nature": "APPEL_OFFRE",
+  "sousnature": null,
+  "nature_libelle": "Avis de marché",
+  "sousnature_libelle": null,
+  "nature_categorise": "appeloffre/standard",
+  "nature_categorise_libelle": "Avis de marché/",
+  "criteres": [
+    "environnementaux"
+  ],
+  "marche_public_simplifie": null,
+  "marche_public_simplifie_label": null,
+  "etat": "INITIAL",
+  "descripteur_code": [
+    "163"
+  ],
+  "dc": [
+    "163"
+  ],
+  "descripteur_libelle": [
+    "Informatique (prestations de services)"
+  ],
+  "type_marche": [
+    "SERVICES"
+  ],
+  "type_marche_facette": [
+    "Services"
+  ],
+  "type_avis": [
+    "5",
+    "1"
+  ],
+  "annonce_lie": null,
+  "annonces_anterieures": null,
+  "source_schema": "3.2.5",
+  "gestion": "{\"REFERENCE\": {\"IDWEB\": \"26-110560\", \"TYPE_AVIS\": {\"FAMILLE\": {\"FNS\": \"\"}, \"PERIMETRE\": {\"FNSimple\": \"\"}, \"NATURE\": {\"APPEL_OFFRE\": \"\"}, \"STATUT\": {\"INITIAL\": \"\"}}}, \"INDEXATION\": {\"SCHEMA\": \"3.2.5\", \"NOMORGANISME\": \"Sm Manche Numérique\", \"TYPE_PROCEDURE\": {\"OUVERT\": \"\"}, \"DATE_PUBLICATION\": \"2026-11-13\", \"DATE_LIMITE_REPONSE\": \"2026-12-04T12:00:00\", \"DATE_FIN_DIFFUSION\": \"2026-12-04\", \"DESCRIPTEURS\": {\"DESCRIPTEUR\": {\"CODE\": \"163\", \"LIBELLE\": \"Informatique (prestations de services)\"}}, \"NATURE_MARCHE\": {\"SERVICES\": \"\"}, \"CRITERES_SOCIAUX_ENV\": {\"ENVIRONNEMENTAUX\": \"\"}, \"DEP_PUBLICATION\": \"50\", \"RESUME_OBJET\": \"Souscription de services de télétransmission « Actes » - Relance\"}}",
+  "donnees": "{\"FNSimple\": {\"organisme\": {\"nom\": \"Jeanne Exemple\", \"mel\": \"contact@example.invalid\", \"tel\": \"+33 1 00 00 00 00\"}, \"initial\": {\"communication\": {\"urlDocConsul\": \"https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dematent.login&type=Dce&Idm=1903061\", \"identifiantInterne\": \"2026-CENTRALE-007\", \"docSecurite\": {\"oui\": \"\"}, \"urlSecurite\": {\"non\": \"\"}, \"nomContact\": {\"nom\": \"Jeanne Exemple\", \"mel\": \"contact@example.invalid\", \"tel\": \"+33 1 00 00 00 00\"}, \"telContact\": {\"nom\": \"Jeanne Exemple\", \"mel\": \"contact@example.invalid\", \"tel\": \"+33 1 00 00 00 00\"}}, \"procedure\": {\"procedureAdapteeO\": \"\", \"capaciteExercice\": \"Renvoi au règlement de la consultation\", \"capaciteEcoFin\": \"Renvoi au règlement de la consultation\", \"capaciteTech\": \"Renvoi au règlement de la consultation\", \"techAchat\": {\"accordCadre\": \"\"}, \"dateReceptionOffres\": \"2026-12-04T12:00:00\", \"presOffres\": {\"autorisee\": \"\"}, \"nbCandidatReduit\": {\"non\": \"\"}, \"attributionSansNegociation\": {\"oui\": \"\"}, \"variantes\": {\"non\": \"\"}, \"categorieAcheteur\": \"Pouvoir Adjudicateur\", \"criteresAttrib\": \"énoncé dans le Rc\"}, \"natureMarche\": {\"intitule\": \"Souscription de services de télétransmission « ACTES » - Relance\", \"codeCPV\": {\"objetPrincipal\": {\"classPrincipale\": \"72318000\"}}, \"natureMarche\": {\"services\": \"\"}, \"description\": \"Accord-cadre à bon de commande\\n1 seul lot mono-attributaire\\n12 mois renouvelable 3 fois\", \"lieuExecution\": \"FRD12 - Manche\", \"dureeMois\": \"12\", \"valeurEstimee\": {\"@devise\": \"EUR\", \"fourchette\": {\"valeurHaute\": \"200000\"}}, \"tranches\": {\"non\": \"\"}, \"reservationMarche\": {\"non\": \"\"}, \"lotsMarche\": {\"non\": \"\"}}, \"informComplementaire\": {\"non\": \"\"}}}}",
+  "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-110560"
+}
