@@ -1,0 +1,34 @@
+tender_import.settings:
+  type: config_object
+  label: 'TenderPilot Import settings'
+  mapping:
+    api_url:
+      type: uri
+      label: 'BOAMP open-data records endpoint (Opendatasoft API v2.1)'
+    descriptor_codes:
+      type: sequence
+      label: 'BOAMP descriptor codes to fetch (163 IT services, 186 software)'
+      sequence:
+        type: string
+        label: 'Descriptor code'
+    days:
+      type: integer
+      label: 'Publication window in days'
+    page_size:
+      type: integer
+      label: 'Records per request (API maximum: 100)'
+    max_notices:
+      type: integer
+      label: 'Maximum notices fetched per run'
+    request_delay_ms:
+      type: integer
+      label: 'Delay between two API requests, in milliseconds'
+    timeout:
+      type: integer
+      label: 'HTTP timeout, in seconds'
+    cron_enabled:
+      type: boolean
+      label: 'Fetch new notices on cron'
+    cron_interval:
+      type: integer
+      label: 'Minimum seconds between two cron fetches'

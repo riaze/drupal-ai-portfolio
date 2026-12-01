@@ -1,0 +1,34 @@
+services:
+  logger.channel.tender_import:
+    parent: logger.channel_base
+    arguments: ['tender_import']
+
+  tender_import.boamp_client:
+    class: Drupal\tender_import\Boamp\BoampClient
+    arguments: ['@http_client', '@config.factory', '@datetime.time']
+
+  tender_import.normalizer:
+    class: Drupal\tender_import\Normalizer\NoticeNormalizer
+
+  tender_import.selection_rule:
+    class: Drupal\tender_import\Import\SelectionRule
+
+  tender_import.issues:
+    class: Drupal\tender_import\Import\ImportIssueRepository
+    arguments: ['@database', '@datetime.time']
+
+  tender_import.writer:
+    class: Drupal\tender_import\Import\TenderWriter
+    arguments: ['@entity_type.manager']
+
+  tender_import.runner:
+    class: Drupal\tender_import\Import\ImportRunner
+    arguments:
+      - '@tender_import.boamp_client'
+      - '@tender_import.normalizer'
+      - '@tender_import.selection_rule'
+      - '@tender_import.writer'
+      - '@tender_import.issues'
+      - '@queue'
+      - '@logger.channel.tender_import'
+  Drupal\tender_import\Import\ImportRunner: '@tender_import.runner'

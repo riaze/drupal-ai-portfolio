@@ -1,0 +1,7 @@
+name: 'TenderPilot Import'
+type: module
+description: 'Imports BOAMP open-data IT notices into Tender nodes through a field whitelist and the Queue API.'
+package: TenderPilot
+core_version_requirement: ^11.1
+dependencies:
+  - tender_core:tender_core

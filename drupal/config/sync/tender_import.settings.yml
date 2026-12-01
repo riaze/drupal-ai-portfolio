@@ -1,0 +1,13 @@
+_core:
+  default_config_hash: z5r6bnV5mm868CmirWLBufhO2mgCkhi16NnpNuet_4Q
+api_url: 'https://boamp-datadila.opendatasoft.com/api/explore/v2.1/catalog/datasets/boamp/records'
+descriptor_codes:
+  - '163'
+  - '186'
+days: 90
+page_size: 100
+max_notices: 1000
+request_delay_ms: 500
+timeout: 30
+cron_enabled: true
+cron_interval: 86400
