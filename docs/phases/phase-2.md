@@ -20,18 +20,20 @@ Source: `https://boamp-datadila.opendatasoft.com/api/explore/v2.1/catalog/datase
    `donnees`, a JSON string holding the full notice. The API cannot filter on
    them reliably: a `like` filter on `donnees` returned 557 notices, of which
    94 out of 100 sampled had no CPV 72 at all.
-2. **Three notice formats**, by `famille`:
-   | Family | `donnees` root | Last 90 days | CPV present |
-   | --- | --- | --- | --- |
-   | JOUE (EU threshold) | `EFORMS` (UBL eForms) | 17 639 | yes |
-   | FNS (national) | `FNSimple` | 10 300 | no |
-   | MAPA (small contracts) | `MAPA` | 1 914 | rarely |
+2. **Four notice formats**, by the root key of `donnees` (CPV share measured
+   on the 780 IT candidates below):
+   | Family | `donnees` root | All notices, 90 days | CPV present | CPV path |
+   | --- | --- | --- | --- | --- |
+   | JOUE (EU threshold) | `EFORMS` (UBL eForms) | 17 639 | always | `cbc:ItemClassificationCode[@listName=cpv]` |
+   | FNS (national) | `FNSimple` | 10 300 | 199 / 202 | `natureMarche/codeCPV`, `lots/lot/codeCPV` |
+   | MAPA (small contracts) | `MAPA` | 1 914 | 3 / 43 | `description/CPV` |
+   | other | `DIVERS` | rare | 2 / 2 | `description/CPV` |
 3. **BOAMP's own descriptor** (`descripteur_code`) is a clean, filterable
    field. Code 163 "Informatique (prestations de services)" and 186
-   "Logiciel" together return **779 notices** over the last 90 days, across
-   all three families. In a sample, about half have a main CPV in division 72;
-   a quarter have no CPV at all (FNS/MAPA); the rest are mostly CPV 48
-   (software packages).
+   "Logiciel" together return **780 notices** over the last 90 days, across
+   all formats. The D-02 rule keeps **536** of them (492 with a CPV 72 code,
+   44 without any CPV, mostly MAPA) and drops 244 (mostly CPV 48, software
+   packages, and 50, IT maintenance). No notice had invalid JSON.
 4. **Personal data is present in `donnees`**: `correspondantPRM/nom`,
    `PersonnePhysique/nom`, `coord` (MAPA), contact blocks under
    `efac:Organizations` (eForms), and the top-level `titulaire` (award
@@ -43,12 +45,17 @@ Source: `https://boamp-datadila.opendatasoft.com/api/explore/v2.1/catalog/datase
 6. Rectifications (`etat = RECTIFICATIF`, ~9 %) are separate notices with
    their own `idweb`, linked to the original through `annonce_lie`. Award
    results ("Résultat de marché") are ~30 % of matches.
+7. **Free text holds contact details too**: across the 780 candidates, 19
+   titles or descriptions contain an email address and 15 a phone number.
+   They are scrubbed at import (task 1). A person's name inside free text
+   cannot be detected reliably; this residual risk is accepted and recorded
+   (R-04).
 
 ## Decisions needed from the client
 
 | ID | Question | Recommended |
 | --- | --- | --- |
-| D-02 | FR-01 says "CPV 72 only", but FNS and MAPA notices have no CPV. Which selection rule? | Fetch descriptors 163 and 186, then **keep** a notice if any of its CPV codes starts with 72, **or** if it has no CPV at all; **drop** it if it has CPV codes and none is 72. Strict CPV 72 would drop every FNS and MAPA notice. Recorded as a change request to FR-01. |
+| D-02 | FR-01 says "CPV 72 only", but MAPA notices rarely carry a CPV and the API cannot filter on CPV. Which selection rule? | Fetch descriptors 163 and 186, then **keep** a notice if any of its CPV codes starts with 72, **or** if it has no CPV at all; **drop** it if it has CPV codes and none is 72. Strict CPV 72 would drop almost every MAPA notice. Recorded as a change request to FR-01. |
 | D-03 | Rectifications: separate tender, or update the original? | Separate tender with notice type "Rectificatif" (simple, idempotent). Linking to the original can come later. |
 | D-04 | Award results ("Résultat de marché"): import or skip? | Import, with notice type "Avis d'attribution", but **never** store `titulaire`. Useful market data, and no personal field. |
 
@@ -63,8 +70,10 @@ Path `drupal/web/modules/custom/tender_import`, depends on `tender_core`.
   `dateparution >= today - N days` and the descriptor codes. Stops at a
   configurable maximum (default 1 000).
 - `NoticeNormalizer`: turns one API record into a `NormalizedNotice`
-  value object, with one strategy per format (`EFORMS`, `FNSimple`, `MAPA`).
-  Throws `UnparseableNoticeException` (reason only, never the raw content).
+  value object, with one strategy per format (`EFORMS`, `FNSimple`, `MAPA`,
+  `DIVERS`). Throws `UnparseableNoticeException` (reason only, never the raw
+  content). Emails and phone numbers in the title and description are
+  replaced by `[coordonnée supprimée]`.
 - `NormalizedNotice`: readonly properties for **exactly** the FR-03 whitelist
   plus notice type. There is no property for anything else, so personal data
   has nowhere to go.

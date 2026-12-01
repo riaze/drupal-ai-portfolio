@@ -238,7 +238,7 @@ Three items need a client decision before Phase 2; the rest have a planned fallb
 | R-01 | Claude API credit: subscription does not cover API billing | AI phase blocked | Client adds a small API credit (5 EUR cap) or demo runs on pre-computed results only. **Decision needed before Phase 3** | Client |
 | R-02 | Hosting for the public demo is not chosen | Phase 7 blocked | Client names the host (VPS or PHP hosting from the existing subscription) or free options are researched. **Decision needed before Phase 7** | Client |
 | R-03 | BOAMP API fields are inconsistent (string JSON, eForms) | Import bugs | Normaliser with fixtures; unparseable notices flagged | Developer |
-| R-04 | Notices contain personal contact data | RGPD breach | Whitelist import, drop contact fields, never send them to the LLM (LEG-02) | Developer |
+| R-04 | Notices contain personal contact data | RGPD breach | Whitelist import, drop contact fields, never send them to the LLM (LEG-02). Emails and phone numbers in free text are scrubbed; a person's name written inside free text cannot be detected reliably (accepted residual risk) | Developer |
 | R-06 | Drupal module versions vs Drupal 10 or 11 | Install friction | Check compatibility at install; prefer Drupal 11 unless a module blocks | Developer |
 | R-07 | One week is tight for 8 phases | Scope slip | Priority order: M requirements first; S and C items are cut before M | PM |
 | R-08 | Competing free services already exist | Looks redundant | Position as a portfolio showcase, not a product | PM |
@@ -268,4 +268,4 @@ Eleven decisions are recorded; one change request (CR-01) is approved.
 
 | ID | Date | Change | Impact on scope, time, budget | Status |
 | --- | --- | --- | --- | --- |
-| CR-01 | 2026-12-01 | FR-01 "CPV 72 only" becomes the D-02 rule: FNS and MAPA notices carry no CPV code, and the API cannot filter on CPV | Scope: more notices (about 779 fetched for 90 days), no time or budget impact | Approved |
+| CR-01 | 2026-12-01 | FR-01 "CPV 72 only" becomes the D-02 rule: MAPA notices rarely carry a CPV code, and the API cannot filter on CPV | Scope: more notices (780 candidates for 90 days, 536 kept), no time or budget impact | Approved |
