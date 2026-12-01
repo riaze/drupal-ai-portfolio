@@ -92,8 +92,6 @@ jobs:
       - name: Config check (code and exported config must match)
         run: scripts/config-check.sh
 
-      - name: Validate content/ (import dry run)
-        run: vendor/bin/drush portfolio:import-content --dry-run
 
   secret-scan:
     name: Secret scan (gitleaks, full history)

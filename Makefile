@@ -18,13 +18,13 @@ else
   DRUSH := cd $(DRUPAL_DIR) && ddev drush
 endif
 
-.PHONY: help setup start stop lint test import-content export-config config-check secrets-scan hooks lighthouse
+.PHONY: help setup start stop lint test export-config config-check secrets-scan hooks lighthouse
 
 help: ## List the available targets
 	@grep -E '^[a-zA-Z_-]+:.*?## ' $(MAKEFILE_LIST) | sort | \
 	  awk 'BEGIN {FS = ":.*?## "}; {printf "  \033[36m%-16s\033[0m %s\n", $$1, $$2}'
 
-setup: ## First run: start DDEV, install dependencies, install the site from config, import content
+setup: ## First run: start DDEV, install dependencies, install the site from config
 	cd $(DRUPAL_DIR) && ddev start
 	cd $(DRUPAL_DIR) && ddev composer install
 	cd $(DRUPAL_DIR) && if ddev drush status --field=bootstrap 2>/dev/null | grep -q Successful; then \
@@ -36,7 +36,6 @@ setup: ## First run: start DDEV, install dependencies, install the site from con
 	  echo "Re-applying config/sync (core drops English on a French install, see docs/architecture.md)"; \
 	  ddev drush deploy -y; \
 	fi
-	$(MAKE) import-content
 	@cd $(DRUPAL_DIR) && ddev drush user:login --no-browser
 
 start: ## Start the local environment
@@ -52,9 +51,6 @@ lint: ## composer validate, PHPCS (Drupal standard) and PHPStan
 
 test: ## PHPUnit: unit and kernel tests of custom code
 	$(EXEC) vendor/bin/phpunit --testsuite=custom
-
-import-content: ## Import the Markdown files in content/ (FR and EN), idempotent
-	$(DRUSH) portfolio:import-content
 
 export-config: ## Export the active configuration to drupal/config/sync
 	$(DRUSH) config:export -y

@@ -9,5 +9,5 @@ fetch:
   timeout: 30
 notification:
   emails:
-    - admin@drupal-ai-portfolio.ddev.site
+    - admin@drupal-ai-tenderpilot.ddev.site
   threshold: all

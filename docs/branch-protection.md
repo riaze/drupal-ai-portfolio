@@ -45,7 +45,7 @@ repositories, and on private repositories only with a paid GitHub plan
 (Pro, Team or Enterprise).
 
 ```bash
-gh api --method POST repos/riaze/drupal-ai-portfolio/rulesets --input - <<'JSON'
+gh api --method POST repos/riaze/tenderpilot-ai/rulesets --input - <<'JSON'
 {
   "name": "main",
   "target": "branch",
