@@ -1,0 +1,33 @@
+uuid: d23862dd-61f7-4fef-873d-ce44664d2d83
+langcode: fr
+status: true
+dependencies:
+  config:
+    - field.field.taxonomy_term.department.field_department_code
+    - taxonomy.vocabulary.department
+  module:
+    - text
+id: taxonomy_term.department.default
+targetEntityType: taxonomy_term
+bundle: department
+mode: default
+content:
+  description:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_department_code:
+    type: string
+    label: inline
+    settings:
+      link_to_entity: false
+      link_rel: canonical
+    third_party_settings: {  }
+    weight: -1
+    region: content
+hidden:
+  langcode: true
+  search_api_excerpt: true

@@ -1,0 +1,19 @@
+uuid: e82cd577-a120-42d7-81ef-468eb07c65d8
+langcode: fr
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_notice_id
+    - node.type.tender
+id: node.tender.field_notice_id
+field_name: field_notice_id
+entity_type: node
+bundle: tender
+label: "Identifiant de l'avis"
+description: "Identifiant BOAMP de l'avis, clé unique de l'import."
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,21 @@
+uuid: 38f2d578-4e1b-4860-8cf2-c3fd395a47f0
+langcode: fr
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ai_drupal_relevant
+    - node.type.tender
+id: node.tender.field_ai_drupal_relevant
+field_name: field_ai_drupal_relevant
+entity_type: node
+bundle: tender
+label: 'Pertinent pour Drupal'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: Oui
+  off_label: Non
+field_type: boolean

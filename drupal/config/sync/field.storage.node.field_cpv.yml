@@ -1,0 +1,20 @@
+uuid: 9443b52c-2f35-4784-b9f5-0e41d41c972f
+langcode: fr
+status: true
+dependencies:
+  module:
+    - node
+    - taxonomy
+id: node.field_cpv
+field_name: field_cpv
+entity_type: node
+type: entity_reference
+settings:
+  target_type: taxonomy_term
+module: core
+locked: false
+cardinality: -1
+translatable: false
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

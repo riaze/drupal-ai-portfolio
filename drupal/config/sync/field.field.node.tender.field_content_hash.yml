@@ -1,0 +1,19 @@
+uuid: cf9bbe11-9234-4e31-8c6e-424c23ecfe88
+langcode: fr
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_content_hash
+    - node.type.tender
+id: node.tender.field_content_hash
+field_name: field_content_hash
+entity_type: node
+bundle: tender
+label: 'Empreinte du contenu'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

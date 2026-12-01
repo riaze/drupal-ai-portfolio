@@ -1,0 +1,33 @@
+uuid: 1ef08e36-ff2a-44a0-b751-725e291b2ac4
+langcode: fr
+status: true
+dependencies:
+  config:
+    - field.field.taxonomy_term.cpv.field_cpv_code
+    - taxonomy.vocabulary.cpv
+  module:
+    - text
+id: taxonomy_term.cpv.default
+targetEntityType: taxonomy_term
+bundle: cpv
+mode: default
+content:
+  description:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_cpv_code:
+    type: string
+    label: inline
+    settings:
+      link_to_entity: false
+      link_rel: canonical
+    third_party_settings: {  }
+    weight: -1
+    region: content
+hidden:
+  langcode: true
+  search_api_excerpt: true

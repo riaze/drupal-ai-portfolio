@@ -6,6 +6,8 @@ dependencies:
     - core.entity_view_mode.node.teaser
     - field.field.node.page.body
     - node.type.page
+  module:
+    - user
 id: node.page.teaser
 targetEntityType: node
 bundle: page
@@ -15,3 +17,4 @@ hidden:
   body: true
   langcode: true
   links: true
+  search_api_excerpt: true

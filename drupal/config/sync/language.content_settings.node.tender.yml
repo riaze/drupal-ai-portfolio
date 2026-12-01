@@ -1,0 +1,16 @@
+uuid: 5599b7a2-9d91-4287-a86c-28b501d70fc5
+langcode: fr
+status: true
+dependencies:
+  config:
+    - node.type.tender
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: false
+id: node.tender
+target_entity_type_id: node
+target_bundle: tender
+default_langcode: site_default
+language_alterable: false

@@ -7,6 +7,7 @@ dependencies:
     - node.type.page
   module:
     - text
+    - user
 id: node.page.default
 targetEntityType: node
 bundle: page
@@ -22,3 +23,4 @@ content:
 hidden:
   langcode: true
   links: true
+  search_api_excerpt: true

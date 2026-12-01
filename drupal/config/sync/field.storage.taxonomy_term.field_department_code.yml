@@ -1,0 +1,21 @@
+uuid: e006d9de-9336-4d30-8053-89a304862fe1
+langcode: fr
+status: true
+dependencies:
+  module:
+    - taxonomy
+id: taxonomy_term.field_department_code
+field_name: field_department_code
+entity_type: taxonomy_term
+type: string
+settings:
+  max_length: 8
+  case_sensitive: false
+  is_ascii: false
+module: core
+locked: false
+cardinality: 1
+translatable: false
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

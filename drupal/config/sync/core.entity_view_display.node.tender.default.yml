@@ -1,0 +1,201 @@
+uuid: fcb09136-faca-4cd8-b899-8e807fc30873
+langcode: fr
+status: true
+dependencies:
+  config:
+    - field.field.node.tender.field_ai_drupal_relevant
+    - field.field.node.tender.field_ai_model
+    - field.field.node.tender.field_ai_run_at
+    - field.field.node.tender.field_ai_status
+    - field.field.node.tender.field_ai_summary
+    - field.field.node.tender.field_ai_technologies
+    - field.field.node.tender.field_buyer_org
+    - field.field.node.tender.field_content_hash
+    - field.field.node.tender.field_cpv
+    - field.field.node.tender.field_deadline
+    - field.field.node.tender.field_department
+    - field.field.node.tender.field_description
+    - field.field.node.tender.field_estimated_value
+    - field.field.node.tender.field_fit_reason
+    - field.field.node.tender.field_fit_score
+    - field.field.node.tender.field_notice_id
+    - field.field.node.tender.field_notice_type
+    - field.field.node.tender.field_publication_date
+    - field.field.node.tender.field_source_url
+    - node.type.tender
+  module:
+    - datetime
+    - field_group
+    - link
+    - text
+    - user
+third_party_settings:
+  field_group:
+    group_ai:
+      children:
+        - field_ai_summary
+        - field_ai_technologies
+        - field_ai_drupal_relevant
+        - field_ai_model
+        - field_ai_run_at
+      label: 'Analyse générée par IA'
+      parent_name: ''
+      region: content
+      weight: 50
+      format_type: fieldset
+      format_settings:
+        classes: tender-ai
+        id: ''
+        label_as_html: false
+        description: "Contenu produit automatiquement par un modèle d'IA à partir de l'avis. À vérifier avant toute décision."
+id: node.tender.default
+targetEntityType: node
+bundle: tender
+mode: default
+content:
+  field_ai_drupal_relevant:
+    type: boolean
+    label: inline
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: 12
+    region: content
+  field_ai_model:
+    type: string
+    label: inline
+    settings:
+      link_to_entity: false
+      link_rel: canonical
+    third_party_settings: {  }
+    weight: 13
+    region: content
+  field_ai_run_at:
+    type: datetime_custom
+    label: inline
+    settings:
+      timezone_override: ''
+      date_format: 'd/m/Y H:i'
+    third_party_settings: {  }
+    weight: 14
+    region: content
+  field_ai_summary:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 10
+    region: content
+  field_ai_technologies:
+    type: string
+    label: inline
+    settings:
+      link_to_entity: false
+      link_rel: canonical
+    third_party_settings: {  }
+    weight: 11
+    region: content
+  field_buyer_org:
+    type: string
+    label: inline
+    settings:
+      link_to_entity: false
+      link_rel: canonical
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_cpv:
+    type: entity_reference_label
+    label: inline
+    settings:
+      link: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_deadline:
+    type: datetime_custom
+    label: inline
+    settings:
+      timezone_override: ''
+      date_format: 'd/m/Y H:i'
+    third_party_settings: {  }
+    weight: 5
+    region: content
+  field_department:
+    type: entity_reference_label
+    label: inline
+    settings:
+      link: false
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_description:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 9
+    region: content
+  field_estimated_value:
+    type: number_decimal
+    label: inline
+    settings:
+      thousand_separator: ' '
+      decimal_separator: ','
+      scale: 2
+      prefix_suffix: true
+    third_party_settings: {  }
+    weight: 6
+    region: content
+  field_notice_id:
+    type: string
+    label: inline
+    settings:
+      link_to_entity: false
+      link_rel: canonical
+    third_party_settings: {  }
+    weight: 7
+    region: content
+  field_notice_type:
+    type: entity_reference_label
+    label: inline
+    settings:
+      link: false
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_publication_date:
+    type: datetime_custom
+    label: inline
+    settings:
+      timezone_override: ''
+      date_format: d/m/Y
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_source_url:
+    type: link
+    label: inline
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 8
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_ai_status: true
+  field_content_hash: true
+  field_fit_reason: true
+  field_fit_score: true
+  langcode: true
+  search_api_excerpt: true

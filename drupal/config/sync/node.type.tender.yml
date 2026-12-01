@@ -1,0 +1,11 @@
+uuid: 9fc0b384-da77-4545-86f4-576ba76c0756
+langcode: fr
+status: true
+dependencies: {  }
+name: "Appel d'offres"
+type: tender
+description: "Avis de marché public informatique importé depuis le BOAMP (données ouvertes). Créé uniquement par l'import."
+help: null
+new_revision: false
+preview_mode: 0
+display_submitted: false

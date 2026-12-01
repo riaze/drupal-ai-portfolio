@@ -1,0 +1,20 @@
+uuid: a425670b-5c52-4c7e-a4ed-cc675e11ece1
+langcode: fr
+status: true
+dependencies:
+  module:
+    - datetime
+    - node
+id: node.field_ai_run_at
+field_name: field_ai_run_at
+entity_type: node
+type: datetime
+settings:
+  datetime_type: datetime
+module: datetime
+locked: false
+cardinality: 1
+translatable: false
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

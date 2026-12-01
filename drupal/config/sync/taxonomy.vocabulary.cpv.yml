@@ -1,0 +1,9 @@
+uuid: f0f27a87-3bfd-44e6-8dc2-d30339c53c95
+langcode: fr
+status: true
+dependencies: {  }
+name: 'Code CPV'
+vid: cpv
+description: 'Codes du vocabulaire commun pour les marchés publics (CPV).'
+weight: 0
+new_revision: false

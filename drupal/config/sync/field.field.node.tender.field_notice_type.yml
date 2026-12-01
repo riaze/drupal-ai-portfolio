@@ -1,0 +1,28 @@
+uuid: 12754cfb-e613-4c52-9127-56ce6828ee32
+langcode: fr
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_notice_type
+    - node.type.tender
+    - taxonomy.vocabulary.notice_type
+id: node.tender.field_notice_type
+field_name: field_notice_type
+entity_type: node
+bundle: tender
+label: "Type d'avis"
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      notice_type: notice_type
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+field_type: entity_reference
