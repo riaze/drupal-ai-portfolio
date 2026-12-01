@@ -10,7 +10,7 @@ Built as a portfolio project to show modern Drupal (custom modules, Queue API,
 Search API, config management, CI) and responsible AI integration (structured
 output, validation, caching, cost limits, no personal data).
 
-> **Status:** Phase 0 (environment). See [docs/spec.md](docs/spec.md) for the
+> **Status:** Phase 2 (import). See [docs/spec.md](docs/spec.md) for the
 > v1 scope, phases and approval gates.
 
 ## Architecture
@@ -45,9 +45,23 @@ capped by daily and monthly limits. AI output is labelled in the UI.
 ## Data and legal
 
 - Source: [BOAMP](https://www.data.gouv.fr/datasets/boamp) open data published
-  by the DILA, reused under the Licence Ouverte / Etalab 2.0.
-- No personal data: buyer contact names, emails and phone numbers are dropped
-  at import and never sent to the LLM.
+  by the DILA, reused under the Licence Ouverte / Etalab 2.0, through its
+  public API (no key, paged requests spaced 500 ms apart).
+- Scope: notices of the last 90 days with the BOAMP IT descriptors
+  (163 "Informatique (prestations de services)", 186 "Logiciel"), kept when a
+  CPV code is in division 72 or when the notice has no CPV code (most MAPA
+  notices).
+- No personal data: the import reads a whitelist of fields (notice ID,
+  title, buyer organisation, CPV, department, dates, estimated value,
+  description, source URL) and nothing else. Contact blocks and award winners
+  are never read, and emails and phone numbers written in titles or
+  descriptions are replaced by `[coordonnée supprimée]`. Nothing personal is
+  sent to the LLM. A person's name written inside free text cannot be
+  detected reliably (accepted residual risk, spec R-04).
+- Update requests from the DILA (published on the dataset's data.gouv.fr
+  page): re-running the import updates every changed notice in place; a notice
+  that must be removed is deleted by hand (`ddev drush entity:delete node
+  <nid>`) and the request is noted in the spec decision log.
 - AI summaries are not legal or procurement advice; each tender links to the
   original notice.
 
@@ -64,6 +78,16 @@ make hooks     # Git hooks: linters, gitleaks, Conventional Commits
 ```
 
 The site runs at <https://tenderpilot.ddev.site> (French) and `/en` (English).
+
+Import tenders (about 500 for 90 days, 20 seconds):
+
+```bash
+cd drupal
+ddev drush tender:import --process           # fetch, queue and write now
+ddev drush tender:import --dry-run --days=7  # counts only, writes nothing
+```
+
+Cron also fetches new notices once a day; the queue writes them.
 
 ## Make targets
 

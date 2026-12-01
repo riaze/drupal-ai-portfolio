@@ -19,7 +19,7 @@ flowchart LR
 | --- | --- |
 | Drupal 11 baseline, FR/EN, `page` type, `tenderpilot` theme, CI | In place (Phase 0) |
 | Tender content type, `cpv` / `department` / `notice_type` taxonomies, `tender_core` (unique notice ID, `TenderFields` names), base modules (AI, Anthropic Provider, Search API, Facets, Field Group) | In place (Phase 1) |
-| `tender_import` | Phase 2 |
+| `tender_import`: BOAMP client, per-format normalizer (eForms, FNSimple, MAPA, DIVERS), field whitelist and contact scrubbing, queue worker with retries, `tender:import` Drush command, daily cron, `tender_import_issue` table | In place (Phase 2) |
 | `tender_ai` (Claude enrichment) | Phase 3 |
 | Fit score, Search API UI | Phase 4-5 |
 
