@@ -1,0 +1,60 @@
+{#
+/**
+ * @file
+ * Tender detail page. The title is printed by the page title block (<h1>).
+ *
+ * Key facts, the notice description, and a link to the original BOAMP
+ * notice. AI fields stay hidden until they are enriched and labelled
+ * (Phases 3 and 5, LEG-04).
+ */
+#}
+{%
+  set facts = [
+    { label: 'Buyer'|t, value: content.field_buyer_org },
+    { label: 'Notice type'|t, value: content.field_notice_type },
+    { label: 'Department'|t, value: content.field_department },
+    { label: 'CPV codes'|t, value: content.field_cpv },
+    { label: 'Published on'|t, value: content.field_publication_date },
+    { label: 'Deadline'|t, value: content.field_deadline },
+    { label: 'Estimated value'|t, value: content.field_estimated_value },
+    { label: 'Notice number'|t, value: content.field_notice_id },
+  ]|filter(fact => fact.value|render|striptags|trim is not empty)
+%}
+<article{{ attributes.addClass('node', 'node--tender', 'node--full', 'tender') }}>
+  {{ title_prefix }}
+  {{ title_suffix }}
+
+  {% if deadline %}
+    <p class="tender__status"><span class="badge badge--{{ deadline.state }}">{{ deadline.label }}</span></p>
+  {% endif %}
+
+  {% if facts %}
+    <dl class="facts">
+      {% for fact in facts %}
+        <div class="facts__item">
+          <dt>{{ fact.label }}</dt>
+          <dd>{{ fact.value }}</dd>
+        </div>
+      {% endfor %}
+    </dl>
+  {% endif %}
+
+  {% if node.field_source_url.uri %}
+    <p class="actions">
+      <a class="button" href="{{ node.field_source_url.uri }}" rel="noopener">{{ 'View the original notice on BOAMP'|t }}</a>
+    </p>
+  {% endif %}
+
+  {% if content.field_description|render|striptags|trim %}
+    <section class="tender__description" aria-labelledby="tender-description-title">
+      <h2 id="tender-description-title">{{ 'Notice description'|t }}</h2>
+      {{ content.field_description }}
+    </section>
+  {% endif %}
+
+  <p class="tender__source">
+    {{ 'Source: BOAMP (DILA), reused under the <a href="@licence">Licence Ouverte / Etalab 2.0</a>.'|t({'@licence': 'https://www.etalab.gouv.fr/licence-ouverte-open-licence/'}) }}
+  </p>
+
+  <p><a href="{{ path('view.tenders.page_1') }}">{{ '← Back to the tenders'|t }}</a></p>
+</article>

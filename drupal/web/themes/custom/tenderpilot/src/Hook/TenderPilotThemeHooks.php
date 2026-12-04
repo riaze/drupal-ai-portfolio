@@ -4,19 +4,33 @@ declare(strict_types=1);
 
 namespace Drupal\tenderpilot\Hook;
 
+use Drupal\Component\Datetime\TimeInterface;
 use Drupal\Core\Cache\Cache;
 use Drupal\Core\Config\ConfigFactoryInterface;
+use Drupal\Core\Datetime\DrupalDateTime;
 use Drupal\Core\Hook\Attribute\Hook;
 use Drupal\Core\Language\LanguageManager;
+use Drupal\Core\StringTranslation\StringTranslationTrait;
+use Drupal\datetime\Plugin\Field\FieldType\DateTimeItem;
 use Drupal\node\NodeInterface;
+use Drupal\tender_core\Deadline;
+use Drupal\tender_core\TenderFields;
 
 /**
  * Hook implementations for the TenderPilot theme.
  */
 final class TenderPilotThemeHooks {
 
+  use StringTranslationTrait;
+
+  /**
+   * Views whose output depends on today's date.
+   */
+  private const DATED_VIEWS = ['tenders'];
+
   public function __construct(
     private readonly ConfigFactoryInterface $configFactory,
+    private readonly TimeInterface $time,
   ) {}
 
   /**
@@ -66,13 +80,65 @@ final class TenderPilotThemeHooks {
   #[Hook('preprocess_node')]
   public function preprocessNode(array &$variables): void {
     $node = $variables['node'] ?? NULL;
-    if (!$node instanceof NodeInterface || $variables['view_mode'] !== 'teaser') {
+    if (!$node instanceof NodeInterface) {
+      return;
+    }
+    if ($node->bundle() === TenderFields::BUNDLE) {
+      $this->addDeadline($variables, $node);
+    }
+    if ($variables['view_mode'] !== 'teaser') {
       return;
     }
     $variables['description'] = $node->hasField('body') && !$node->get('body')->isEmpty()
       ? $node->get('body')->summary
       : NULL;
     $variables['heading_level'] = $variables['elements']['#tenderpilot_heading_level'] ?? 2;
+  }
+
+  /**
+   * Adds the deadline badge of a tender: state, days left and label.
+   *
+   * The badge changes with the date, so it carries the deadline cache tag
+   * that cron invalidates once per day.
+   *
+   * @param array<string, mixed> $variables
+   *   The node template variables.
+   * @param \Drupal\node\NodeInterface $node
+   *   The tender.
+   */
+  private function addDeadline(array &$variables, NodeInterface $node): void {
+    $variables['#cache']['tags'] = Cache::mergeTags($variables['#cache']['tags'] ?? [], [Deadline::CACHE_TAG]);
+    $item = $node->get(TenderFields::DEADLINE)->first();
+    $date = $item instanceof DateTimeItem ? $item->get('date')->getValue() : NULL;
+    if (!$date instanceof DrupalDateTime) {
+      return;
+    }
+    $timezone = (string) $this->configFactory->get('system.date')->get('timezone.default') ?: 'UTC';
+    $now = new \DateTimeImmutable('@' . $this->time->getRequestTime());
+    $days = Deadline::daysLeft($date->getPhpDateTime(), $now, new \DateTimeZone($timezone));
+    $state = Deadline::state($days);
+    $variables['deadline'] = [
+      'state' => $state,
+      'days' => $days,
+      'label' => match (TRUE) {
+        $state === Deadline::CLOSED => $this->t('Closed'),
+        $days === 0 => $this->t('Closes today'),
+        default => $this->formatPlural($days, '1 day left', '@count days left'),
+      },
+    ];
+  }
+
+  /**
+   * Implements hook_preprocess_HOOK() for views-view.html.twig.
+   *
+   * A listing filtered on today's date must also expire with the day, even
+   * when it has no rows to carry the tag.
+   */
+  #[Hook('preprocess_views_view')]
+  public function preprocessViewsView(array &$variables): void {
+    if (in_array($variables['view']->id(), self::DATED_VIEWS, TRUE)) {
+      $variables['#cache']['tags'] = Cache::mergeTags($variables['#cache']['tags'] ?? [], [Deadline::CACHE_TAG]);
+    }
   }
 
   /**
