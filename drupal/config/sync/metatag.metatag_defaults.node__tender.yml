@@ -1,0 +1,9 @@
+uuid: 5a7acc26-12d6-4bd8-860a-2a2098fa725a
+langcode: fr
+status: true
+dependencies: {  }
+id: node__tender
+label: 'Contenu : Appel d’offres'
+tags:
+  description: '[node:field_description:value]'
+  og_description: '[node:field_description:value]'

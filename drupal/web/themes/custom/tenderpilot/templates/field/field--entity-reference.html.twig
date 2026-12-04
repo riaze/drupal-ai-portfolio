@@ -1,0 +1,23 @@
+{#
+/**
+ * @file
+ * Entity reference labels (CPV, department, notice type) as one line.
+ *
+ * Several values are separated by commas instead of running together.
+ */
+#}
+{%
+  set classes = [
+    'field',
+    'field--name-' ~ field_name|clean_class,
+    'field--type-' ~ field_type|clean_class,
+  ]
+%}
+<span{{ attributes.addClass(classes) }}>
+  {%- if not label_hidden -%}
+    <span{{ title_attributes.addClass('field__label') }}>{{ label }}</span>
+  {%- endif -%}
+  {%- for item in items -%}
+    {{ item.content }}{% if not loop.last %}, {% endif %}
+  {%- endfor -%}
+</span>

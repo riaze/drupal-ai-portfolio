@@ -1,0 +1,96 @@
+uuid: fce1c07b-d11e-4118-ac54-44191a62ed35
+langcode: fr
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.tender.field_ai_drupal_relevant
+    - field.field.node.tender.field_ai_model
+    - field.field.node.tender.field_ai_run_at
+    - field.field.node.tender.field_ai_status
+    - field.field.node.tender.field_ai_summary
+    - field.field.node.tender.field_ai_technologies
+    - field.field.node.tender.field_buyer_org
+    - field.field.node.tender.field_content_hash
+    - field.field.node.tender.field_cpv
+    - field.field.node.tender.field_deadline
+    - field.field.node.tender.field_department
+    - field.field.node.tender.field_description
+    - field.field.node.tender.field_estimated_value
+    - field.field.node.tender.field_fit_reason
+    - field.field.node.tender.field_fit_score
+    - field.field.node.tender.field_notice_id
+    - field.field.node.tender.field_notice_type
+    - field.field.node.tender.field_publication_date
+    - field.field.node.tender.field_source_url
+    - node.type.tender
+  module:
+    - datetime
+id: node.tender.teaser
+targetEntityType: node
+bundle: tender
+mode: teaser
+content:
+  field_buyer_org:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+      link_rel: canonical
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_deadline:
+    type: datetime_custom
+    label: hidden
+    settings:
+      timezone_override: ''
+      date_format: d/m/Y
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_department:
+    type: entity_reference_label
+    label: hidden
+    settings:
+      link: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_estimated_value:
+    type: number_decimal
+    label: hidden
+    settings:
+      thousand_separator: ' '
+      decimal_separator: ','
+      scale: 0
+      prefix_suffix: true
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_notice_type:
+    type: entity_reference_label
+    label: hidden
+    settings:
+      link: false
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden:
+  field_ai_drupal_relevant: true
+  field_ai_model: true
+  field_ai_run_at: true
+  field_ai_status: true
+  field_ai_summary: true
+  field_ai_technologies: true
+  field_content_hash: true
+  field_cpv: true
+  field_description: true
+  field_fit_reason: true
+  field_fit_score: true
+  field_notice_id: true
+  field_publication_date: true
+  field_source_url: true
+  langcode: true
+  links: true
+  search_api_excerpt: true

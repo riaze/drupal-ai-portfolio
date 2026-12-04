@@ -25,3 +25,56 @@ msgstr "Voir la démo"
 
 msgid "View the code"
 msgstr "Voir le code"
+
+msgid "Closed"
+msgstr "Clôturé"
+
+msgid "Closes today"
+msgstr "Clôture aujourd'hui"
+
+msgid "1 day left"
+msgid_plural "@count days left"
+msgstr[0] "1 jour restant"
+msgstr[1] "@count jours restants"
+
+msgid "Deadline:"
+msgstr "Date limite :"
+
+msgid "Buyer"
+msgstr "Acheteur"
+
+msgid "Notice type"
+msgstr "Type d'avis"
+
+msgid "Department"
+msgstr "Département"
+
+msgid "CPV codes"
+msgstr "Codes CPV"
+
+msgid "Published on"
+msgstr "Publié le"
+
+msgid "Deadline"
+msgstr "Date limite"
+
+msgid "Estimated value"
+msgstr "Valeur estimée"
+
+msgid "Notice number"
+msgstr "N° d'avis"
+
+msgid "View the original notice on BOAMP"
+msgstr "Consulter l'avis original sur le BOAMP"
+
+msgid "Notice description"
+msgstr "Description de l'avis"
+
+msgid "Source: BOAMP (DILA), reused under the <a href=\"@licence\">Licence Ouverte / Etalab 2.0</a>."
+msgstr "Source : BOAMP (DILA), réutilisé sous <a href=\"@licence\">Licence Ouverte / Etalab 2.0</a>."
+
+msgid "← Back to the tenders"
+msgstr "← Retour aux appels d'offres"
+
+msgid "Data: <a href=\"@boamp\">BOAMP</a> (DILA), <a href=\"@licence\">Licence Ouverte / Etalab 2.0</a>"
+msgstr "Données : <a href=\"@boamp\">BOAMP</a> (DILA), <a href=\"@licence\">Licence Ouverte / Etalab 2.0</a>"

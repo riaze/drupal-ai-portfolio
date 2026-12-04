@@ -26,6 +26,9 @@
   <footer class="site-footer">
     <div class="container site-footer__inner">
       {{ page.footer }}
+      <p class="site-footer__data">
+        {{ 'Data: <a href="@boamp">BOAMP</a> (DILA), <a href="@licence">Licence Ouverte / Etalab 2.0</a>'|t({'@boamp': 'https://www.boamp.fr/', '@licence': 'https://www.etalab.gouv.fr/licence-ouverte-open-licence/'}) }}
+      </p>
       <p class="site-footer__copyright">© {{ copyright_year }} {{ site_name }}</p>
     </div>
   </footer>

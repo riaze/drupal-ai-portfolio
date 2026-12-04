@@ -1,0 +1,35 @@
+{#
+/**
+ * @file
+ * Tender card in listings: title, buyer, key facts and deadline badge.
+ *
+ * The whole card is clickable through the title link.
+ */
+#}
+{% set heading = 'h' ~ heading_level|default(2) %}
+{% set meta = [content.field_notice_type, content.field_department, content.field_estimated_value]|filter(item => item|render|striptags|trim is not empty) %}
+<article{{ attributes.addClass('card', 'card--tender') }}>
+  <div class="card__body">
+    {% if deadline %}
+      <p class="card__badge"><span class="badge badge--{{ deadline.state }}">{{ deadline.label }}</span></p>
+    {% endif %}
+    {{ title_prefix }}
+    <{{ heading }}{{ title_attributes.addClass('card__title') }}>
+      <a href="{{ url }}" rel="bookmark" class="card__link">{{ label }}</a>
+    </{{ heading }}>
+    {{ title_suffix }}
+    {% if content.field_buyer_org|render|striptags|trim %}
+      <div class="card__buyer">{{ content.field_buyer_org }}</div>
+    {% endif %}
+    {% if meta %}
+      <ul class="card__facts">
+        {% for item in meta %}
+          <li>{{ item }}</li>
+        {% endfor %}
+      </ul>
+    {% endif %}
+    {% if content.field_deadline|render|striptags|trim %}
+      <div class="card__deadline">{{ 'Deadline:'|t }} {{ content.field_deadline }}</div>
+    {% endif %}
+  </div>
+</article>
