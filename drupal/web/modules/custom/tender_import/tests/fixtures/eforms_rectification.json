@@ -1,0 +1,63 @@
+{
+  "idweb": "26-87335",
+  "id": "26_87335",
+  "contractfolderid": "02e154df-fa70-4876-835b-6558ba551e1d",
+  "objet": "Maintenance du modèle de simulations multimodales des déplacements et de transport de marchandises de Nantes Métropole - N3M",
+  "filename": "26-87335",
+  "famille": "JOUE",
+  "code_departement": [
+    "44"
+  ],
+  "code_departement_prestation": null,
+  "famille_libelle": "Marchés européens",
+  "dateparution": "2026-09-10",
+  "datefindiffusion": "2026-10-29",
+  "datelimitereponse": "2026-10-29T10:00:00+00:00",
+  "nomacheteur": "Nantes Métropole",
+  "titulaire": null,
+  "perimetre": "DIRECTIVE-24",
+  "type_procedure": "OUVERT",
+  "soustype_procedure": null,
+  "procedure_libelle": "Procédure Ouverte",
+  "procedure_categorise": "OUVERT/",
+  "nature": "APPEL_OFFRE",
+  "sousnature": "STANDARD",
+  "nature_libelle": "Avis de marché",
+  "sousnature_libelle": null,
+  "nature_categorise": "appeloffre/standard",
+  "nature_categorise_libelle": "Avis de marché/",
+  "criteres": null,
+  "marche_public_simplifie": null,
+  "marche_public_simplifie_label": null,
+  "etat": "RECTIFICATIF",
+  "descripteur_code": [
+    "196",
+    "186"
+  ],
+  "dc": [
+    "196",
+    "186"
+  ],
+  "descripteur_libelle": [
+    "Maintenance",
+    "Logiciel"
+  ],
+  "type_marche": [
+    "SERVICES"
+  ],
+  "type_marche_facette": [
+    "Services"
+  ],
+  "type_avis": [
+    "5",
+    "1"
+  ],
+  "annonce_lie": [
+    "26-61592"
+  ],
+  "annonces_anterieures": null,
+  "source_schema": "3.2.5",
+  "gestion": "{\"REFERENCE\": {\"IDWEB\": \"26-87335\", \"TYPE_AVIS\": {\"FAMILLE\": {\"JOUE\": \"\"}, \"PERIMETRE\": {\"DIRECTIVE-24\": \"\"}, \"NATURE\": {\"APPEL_OFFRE\": {\"STANDARD\": \"\"}}, \"STATUT\": {\"RECTIFICATIF\": \"\"}}, \"ANNONCE_ANTERIEUR\": {\"IDWEB\": \"26-61592\"}}, \"INDEXATION\": {\"SCHEMA\": \"3.2.5\", \"NOMORGANISME\": \"Nantes Métropole\", \"TYPE_PROCEDURE\": {\"OUVERT\": \"\"}, \"DATE_PUBLICATION\": \"2026-09-10\", \"DATE_LIMITE_REPONSE\": \"2026-10-29T12:00:00+02:00\", \"DATE_FIN_DIFFUSION\": \"2026-10-29\", \"DESCRIPTEURS\": {\"DESCRIPTEUR\": [{\"CODE\": \"196\", \"LIBELLE\": \"Maintenance\"}, {\"CODE\": \"186\", \"LIBELLE\": \"Logiciel\"}]}, \"NATURE_MARCHE\": {\"SERVICES\": \"\"}, \"DEP_PUBLICATION\": \"44\", \"RESUME_OBJET\": \"Maintenance du modèle de simulations multimodales des déplacements et de transport de marchandises de Nantes Métropole - N3M\"}}",
+  "donnees": "{\"EFORMS\": {\"ContractNotice\": {\"ext:UBLExtensions\": {\"ext:UBLExtension\": {\"ext:ExtensionContent\": {\"efext:EformsExtension\": {\"efac:Changes\": {\"efbc:ChangedNoticeIdentifier\": \"428747-2026\", \"efac:Change\": {\"efbc:ChangeDescription\": {\"@languageID\": \"FRA\", \"#text\": \"La modification a pour objet une simple rectification du numéro de consultation renseigné dans l'avis (\\\"identifiant interne\\\"). Le n° de référence permettant d'accéder à la consultation sur la plateforme de dématérialisation des marchés (https://marchespublics.nantesmetropole.fr) n'est pas 2026NM0000029, mais bien 2026NM000134.\"}, \"efbc:ProcurementDocumentsChangeIndicator\": \"false\", \"efac:ChangedSection\": {\"efbc:ChangedSectionIdentifier\": \"LOT-0001\"}}, \"efac:ChangeReason\": {\"cbc:ReasonCode\": {\"@listName\": \"change-corrig-justification\", \"#text\": \"cor-buy\"}, \"efbc:ReasonDescription\": {\"@languageID\": \"FRA\", \"#text\": \"La modification a pour objet une simple rectification du numéro de consultation renseigné dans l'avis (\\\"identifiant interne\\\"). Le n° de référence permettant d'accéder à la consultation sur la plateforme de dématérialisation des marchés (https://marchespublics.nantesmetropole.fr) n'est pas 2026NM0000029, mais bien 2026NM000134.\"}}}, \"efac:NoticeSubType\": {\"cbc:SubTypeCode\": {\"@listName\": \"notice-subtype\", \"#text\": \"16\"}}, \"efac:Organizations\": {\"nom\": \"Jeanne Exemple\", \"mel\": \"contact@example.invalid\", \"tel\": \"+33 1 00 00 00 00\"}}}}}, \"cbc:UBLVersionID\": \"2.3\", \"cbc:CustomizationID\": \"eforms-sdk-1.13\", \"cbc:ID\": {\"@schemeName\": \"notice-id\", \"#text\": \"70ff49fa-4511-4292-898d-6014753d7472\"}, \"cbc:ContractFolderID\": \"02e154df-fa70-4876-835b-6558ba551e1d\", \"cbc:IssueDate\": \"2026-09-09+02:00\", \"cbc:IssueTime\": \"10:38:40+02:00\", \"cbc:VersionID\": \"01\", \"cbc:RegulatoryDomain\": \"32014L0024\", \"cbc:NoticeTypeCode\": {\"@listName\": \"competition\", \"#text\": \"cn-standard\"}, \"cbc:NoticeLanguageCode\": {\"@listName\": \"eu-official-language\", \"#text\": \"FRA\"}, \"cac:ContractingParty\": {\"nom\": \"Jeanne Exemple\", \"mel\": \"contact@example.invalid\", \"tel\": \"+33 1 00 00 00 00\"}, \"cac:TenderingTerms\": {\"cac:TendererQualificationRequest\": {\"cac:SpecificTendererRequirement\": {\"cbc:TendererRequirementTypeCode\": {\"@listName\": \"exclusion-grounds-source\", \"#text\": \"epo-procurement-document\"}}}}, \"cac:TenderingProcess\": {\"cbc:ProcedureCode\": {\"@listName\": \"procurement-procedure-type\", \"#text\": \"open\"}, \"cac:ProcessJustification\": {\"cbc:ProcessReasonCode\": {\"@listName\": \"accelerated-procedure\", \"#text\": \"false\"}}}, \"cac:ProcurementProject\": {\"cbc:ID\": \"2026NM000134\", \"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"Maintenance du modèle de simulations multimodales des déplacements et de transport de marchandises de Nantes Métropole - N3M\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Maintenance du modèle de simulations multimodales des déplacements et de transport de marchandises de Nantes Métropole - N3M\"}, \"cbc:ProcurementTypeCode\": {\"@listName\": \"contract-nature\", \"#text\": \"services\"}, \"cac:MainCommodityClassification\": {\"cbc:ItemClassificationCode\": {\"@listName\": \"cpv\", \"#text\": \"72267000\"}}, \"cac:RealizedLocation\": {\"cac:Address\": {\"cbc:CountrySubentityCode\": {\"@listName\": \"nuts-lvl3\", \"#text\": \"FRG01\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}}}, \"cac:ProcurementProjectLot\": {\"cbc:ID\": {\"@schemeName\": \"Lot\", \"#text\": \"LOT-0001\"}, \"cac:TenderingTerms\": {\"cbc:VariantConstraintCode\": {\"@listName\": \"permission\", \"#text\": \"not-allowed\"}, \"cbc:FundingProgramCode\": {\"@listName\": \"eu-funded\", \"#text\": \"no-eu-funds\"}, \"cbc:RecurringProcurementIndicator\": \"false\", \"cac:CallForTendersDocumentReference\": {\"cbc:ID\": \"1\", \"cbc:DocumentType\": \"non-restricted-document\", \"cac:Attachment\": {\"cac:ExternalReference\": {\"cbc:URI\": \"https://marchespublics.nantesmetropole.fr\"}}}, \"cac:TendererQualificationRequest\": [{\"cac:SpecificTendererRequirement\": {\"cbc:TendererRequirementTypeCode\": {\"@listName\": \"selection-criteria-source\", \"#text\": \"epo-procurement-document\"}}}, {\"cbc:CompanyLegalFormCode\": {\"@listName\": \"required\", \"#text\": \"false\"}}, {\"cac:SpecificTendererRequirement\": {\"cbc:TendererRequirementTypeCode\": {\"@listName\": \"reserved-procurement\", \"#text\": \"none\"}}}], \"cac:ContractExecutionRequirement\": [{\"cbc:ExecutionRequirementCode\": {\"@listName\": \"reserved-execution\", \"#text\": \"no\"}}, {\"cbc:ExecutionRequirementCode\": {\"@listName\": \"conditions\", \"#text\": \"performance\"}}, {\"cbc:ExecutionRequirementCode\": {\"@listName\": \"einvoicing\", \"#text\": \"required\"}}, {\"cbc:ExecutionRequirementCode\": {\"@listName\": \"ecatalog-submission\", \"#text\": \"not-allowed\"}}, {\"cbc:ExecutionRequirementCode\": {\"@listName\": \"esignature-submission\", \"#text\": \"false\"}}], \"cac:AdditionalInformationParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0001\"}}, \"cac:DocumentProviderParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0001\"}}, \"cac:TenderRecipientParty\": {\"cbc:EndpointID\": \"https://marchespublics.nantesmetropole.fr/entreprise/consultation/532364?orgAcronyme=t5y\", \"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0001\"}}, \"cac:TenderEvaluationParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0001\"}}, \"cac:TenderValidityPeriod\": {\"cbc:DurationMeasure\": {\"@unitCode\": \"MONTH\", \"#text\": \"5\"}}, \"cac:AppealTerms\": {\"cac:PresentationPeriod\": {\"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"voir documents de la consultation\"}}, \"cac:AppealReceiverParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0002\"}}}, \"cac:Language\": {\"cbc:ID\": \"FRA\"}, \"cac:PostAwardProcess\": {\"cbc:ElectronicOrderUsageIndicator\": \"false\", \"cbc:ElectronicPaymentUsageIndicator\": \"false\"}}, \"cac:TenderingProcess\": {\"cbc:SubmissionMethodCode\": {\"@listName\": \"esubmission\", \"#text\": \"required\"}, \"cbc:GovernmentAgreementConstraintIndicator\": \"true\", \"cac:TenderSubmissionDeadlinePeriod\": {\"cbc:EndDate\": \"2026-10-29+01:00\", \"cbc:EndTime\": \"12:00:00+02:00\"}, \"cac:AuctionTerms\": {\"cbc:AuctionConstraintIndicator\": \"false\"}, \"cac:ContractingSystem\": [{\"cbc:ContractingSystemTypeCode\": {\"@listName\": \"framework-agreement\", \"#text\": \"none\"}}, {\"cbc:ContractingSystemTypeCode\": {\"@listName\": \"dps-usage\", \"#text\": \"none\"}}]}, \"cac:ProcurementProject\": {\"cbc:ID\": \"2026NM000134\", \"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"Maintenance du modèle de simulations multimodales des déplacements et de transport de marchandises de Nantes Métropole - N3M\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Maintenance du modèle de simulations multimodales des déplacements et de transport de marchandises de Nantes Métropole - N3M\"}, \"cbc:ProcurementTypeCode\": {\"@listName\": \"contract-nature\", \"#text\": \"services\"}, \"cbc:SMESuitableIndicator\": \"true\", \"cac:MainCommodityClassification\": {\"cbc:ItemClassificationCode\": {\"@listName\": \"cpv\", \"#text\": \"72267000\"}}, \"cac:RealizedLocation\": {\"cac:Address\": {\"cbc:CountrySubentityCode\": {\"@listName\": \"nuts-lvl3\", \"#text\": \"FRG01\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}}, \"cac:PlannedPeriod\": {\"cbc:DurationMeasure\": {\"@unitCode\": \"MONTH\", \"#text\": \"48\"}}}}}}}",
+  "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-87335"
+}

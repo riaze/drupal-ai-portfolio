@@ -5,7 +5,7 @@ enriches them with Claude. Portfolio showcase for French Drupal recruiters.
 
 - v1 spec (source of truth): docs/spec.md. Read only the sections you need.
 - Long-term vision, NOT in scope now: docs/roadmap-tenderpilot.md.
-- Current phase: 1 (Data model). Brief: docs/phases/phase-1.md
+- Current phase: 2 (Import). Brief: docs/phases/phase-2.md
 - Do NOT start the next phase until the client says the gate is approved.
   When a gate is approved, update the "Current phase" line above.
 

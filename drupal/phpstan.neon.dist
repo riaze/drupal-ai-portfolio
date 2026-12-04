@@ -21,3 +21,8 @@ parameters:
     -
       identifier: missingType.iterableValue
       path: web/themes/custom/*/src/Hook/*
+    # Same convention for procedural install hooks (hook_schema() returns an
+    # untyped schema array and must not carry a @return tag).
+    -
+      identifier: missingType.iterableValue
+      path: web/modules/custom/*/*.install

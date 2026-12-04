@@ -1,0 +1,62 @@
+{
+  "idweb": "26-96683",
+  "id": "26_96683",
+  "contractfolderid": "36fedbe4-2c0c-43ca-a595-fb7d47349287",
+  "objet": "Acquisition et intégration d'une solution Informatique de gestion des risques (SIGR) au niveau du Groupe AG2R LA MONDIALE",
+  "filename": "26-96683",
+  "famille": "JOUE",
+  "code_departement": [
+    "75"
+  ],
+  "code_departement_prestation": null,
+  "famille_libelle": "Marchés européens",
+  "dateparution": "2026-10-08",
+  "datefindiffusion": "2026-11-13",
+  "datelimitereponse": null,
+  "nomacheteur": "GIE AG2R",
+  "titulaire": [
+    "Jeanne Exemple"
+  ],
+  "perimetre": "DIRECTIVE-24",
+  "type_procedure": "NEGOCIE",
+  "soustype_procedure": null,
+  "procedure_libelle": "Procédure Négociée",
+  "procedure_categorise": "NEGOCIE/",
+  "nature": "ATTRIBUTION",
+  "sousnature": "STANDARD",
+  "nature_libelle": "Résultat de marché",
+  "sousnature_libelle": null,
+  "nature_categorise": "attribution/standard",
+  "nature_categorise_libelle": "Résultat de marché/",
+  "criteres": null,
+  "marche_public_simplifie": null,
+  "marche_public_simplifie_label": null,
+  "etat": "INITIAL",
+  "descripteur_code": [
+    "186"
+  ],
+  "dc": [
+    "186"
+  ],
+  "descripteur_libelle": [
+    "Logiciel"
+  ],
+  "type_marche": [
+    "SERVICES"
+  ],
+  "type_marche_facette": [
+    "Services"
+  ],
+  "type_avis": [
+    "10",
+    "6"
+  ],
+  "annonce_lie": [
+    "26-3509"
+  ],
+  "annonces_anterieures": null,
+  "source_schema": "3.2.5",
+  "gestion": "{\"REFERENCE\": {\"IDWEB\": \"26-96683\", \"TYPE_AVIS\": {\"FAMILLE\": {\"JOUE\": \"\"}, \"PERIMETRE\": {\"DIRECTIVE-24\": \"\"}, \"NATURE\": {\"ATTRIBUTION\": {\"STANDARD\": \"\"}}, \"STATUT\": {\"INITIAL\": \"\"}}, \"ANNONCE_ANTERIEUR\": {\"IDWEB\": \"26-3509\"}}, \"INDEXATION\": {\"SCHEMA\": \"3.2.5\", \"NOMORGANISME\": \"GIE AG2R\", \"TITULAIRES\": {\"nom\": \"Jeanne Exemple\", \"mel\": \"contact@example.invalid\", \"tel\": \"+33 1 00 00 00 00\"}, \"TYPE_PROCEDURE\": {\"NEGOCIE\": \"\"}, \"DATE_PUBLICATION\": \"2026-10-08\", \"DATE_FIN_DIFFUSION\": \"2026-11-13\", \"DESCRIPTEURS\": {\"DESCRIPTEUR\": {\"CODE\": \"186\", \"LIBELLE\": \"Logiciel\"}}, \"NATURE_MARCHE\": {\"SERVICES\": \"\"}, \"DEP_PUBLICATION\": \"75\", \"RESUME_OBJET\": \"Acquisition et intégration d'une solution Informatique de gestion des risques (SIGR) au niveau du Groupe AG2R LA MONDIALE\"}}",
+  "donnees": "{\"EFORMS\": {\"ContractAwardNotice\": {\"ext:UBLExtensions\": {\"ext:UBLExtension\": {\"ext:ExtensionContent\": {\"efext:EformsExtension\": {\"efac:NoticeResult\": {\"cbc:TotalAmount\": {\"@currencyID\": \"EUR\", \"#text\": \"1200\"}, \"efbc:OverallMaximumFrameworkContractsAmount\": {\"@currencyID\": \"EUR\", \"#text\": \"1200\"}, \"efac:LotResult\": {\"cbc:ID\": {\"@schemeName\": \"result\", \"#text\": \"RES-0001\"}, \"cbc:TenderResultCode\": {\"@listName\": \"winner-selection-status\", \"#text\": \"selec-w\"}, \"efac:LotTender\": {\"cbc:ID\": \"TEN-0001\"}, \"efac:FrameworkAgreementValues\": {\"cbc:MaximumValueAmount\": {\"@currencyID\": \"EUR\", \"#text\": \"1200\"}}, \"efac:ReceivedSubmissionsStatistics\": {\"efbc:StatisticsCode\": {\"@listName\": \"received-submission-type\", \"#text\": \"t-esubm\"}, \"efbc:StatisticsNumeric\": \"4\"}, \"efac:SettledContract\": {\"cbc:ID\": \"CON-0001\"}, \"efac:TenderLot\": {\"cbc:ID\": \"LOT-0001\"}}, \"efac:LotTender\": {\"cbc:ID\": {\"@schemeName\": \"tender\", \"#text\": \"TEN-0001\"}, \"cac:LegalMonetaryTotal\": {\"cbc:PayableAmount\": {\"@currencyID\": \"EUR\", \"#text\": \"0\"}}, \"efac:SubcontractingTerm\": {\"efbc:TermCode\": {\"@listName\": \"applicability\", \"#text\": \"no\"}}, \"efac:TenderingParty\": {\"cbc:ID\": \"TPA-0001\"}, \"efac:TenderLot\": {\"cbc:ID\": \"LOT-0001\"}, \"efac:TenderReference\": {\"cbc:ID\": \"Offre DELTA RM\"}}, \"efac:SettledContract\": {\"cbc:ID\": {\"@schemeName\": \"contract\", \"#text\": \"CON-0001\"}, \"cbc:IssueDate\": \"2026-10-06+02:00\", \"efbc:ContractFrameworkIndicator\": \"true\", \"cac:NoticeDocumentReference\": {\"cbc:ID\": \"24457-2026\"}, \"efac:ContractReference\": {\"cbc:ID\": \"IT_2026_NUMERO_1\"}, \"efac:LotTender\": {\"cbc:ID\": \"TEN-0001\"}}, \"efac:TenderingParty\": {\"cbc:ID\": {\"@schemeName\": \"tendering-party\", \"#text\": \"TPA-0001\"}, \"cbc:Name\": \"Offre candidat DELTA RM\", \"efac:Tenderer\": {\"cbc:ID\": \"ORG-0004\"}}}, \"efac:NoticeSubType\": {\"cbc:SubTypeCode\": {\"@listName\": \"notice-subtype\", \"#text\": \"29\"}}, \"efac:Organizations\": {\"nom\": \"Jeanne Exemple\", \"mel\": \"contact@example.invalid\", \"tel\": \"+33 1 00 00 00 00\"}}}}}, \"cbc:UBLVersionID\": \"2.3\", \"cbc:CustomizationID\": \"eforms-sdk-1.13\", \"cbc:ID\": {\"@schemeName\": \"notice-id\", \"#text\": \"abecda2f-f308-4303-94bc-6fd15bc5e52e\"}, \"cbc:ContractFolderID\": \"36fedbe4-2c0c-43ca-a595-fb7d47349287\", \"cbc:IssueDate\": \"2026-10-06+02:00\", \"cbc:IssueTime\": \"17:34:17+02:00\", \"cbc:VersionID\": \"01\", \"cbc:RegulatoryDomain\": \"32014L0024\", \"cbc:NoticeTypeCode\": {\"@listName\": \"result\", \"#text\": \"can-standard\"}, \"cbc:NoticeLanguageCode\": {\"@listName\": \"language\", \"#text\": \"FRA\"}, \"cac:ContractingParty\": {\"nom\": \"Jeanne Exemple\", \"mel\": \"contact@example.invalid\", \"tel\": \"+33 1 00 00 00 00\"}, \"cac:TenderingProcess\": {\"cbc:ProcedureCode\": {\"@listName\": \"procurement-procedure-type\", \"#text\": \"neg-w-call\"}, \"cac:NoticeDocumentReference\": {\"cbc:ID\": \"c048caac-421d-4da4-b33f-630319d7275b-01\"}, \"cac:ProcessJustification\": {\"cbc:ProcessReasonCode\": {\"@listName\": \"accelerated-procedure\", \"#text\": \"false\"}}}, \"cac:ProcurementProject\": {\"cbc:ID\": \"IT_2026_NUMERO_1\", \"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"Acquisition et intégration d'une solution Informatique de gestion des risques (SIGR) au niveau du Groupe AG2R LA MONDIALE\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Acquisition et intégration d'une solution Informatique de gestion des risques (SIGR) au niveau du Groupe AG2R LA MONDIALE\"}, \"cbc:ProcurementTypeCode\": {\"@listName\": \"contract-nature\", \"#text\": \"services\"}, \"cac:RequestedTenderTotal\": {\"cbc:EstimatedOverallContractAmount\": {\"@currencyID\": \"EUR\", \"#text\": \"0.00\"}}, \"cac:MainCommodityClassification\": {\"cbc:ItemClassificationCode\": {\"@listName\": \"cpv\", \"#text\": \"72000000\"}}, \"cac:RealizedLocation\": {\"cac:Address\": {\"cbc:CountrySubentityCode\": {\"@listName\": \"nuts\", \"#text\": \"FR101\"}, \"cac:Country\": {\"cbc:IdentificationCode\": {\"@listName\": \"country\", \"#text\": \"FRA\"}}}}}, \"cac:ProcurementProjectLot\": {\"cbc:ID\": {\"@schemeName\": \"Lot\", \"#text\": \"LOT-0001\"}, \"cac:TenderingTerms\": {\"cbc:FundingProgramCode\": {\"@listName\": \"eu-funded\", \"#text\": \"no-eu-funds\"}, \"cac:AwardingTerms\": {\"cac:AwardingCriterion\": {\"cbc:CalculationExpression\": {\"@languageID\": \"FRA\", \"#text\": \"Voir le cahier des charges\"}, \"cac:SubordinateAwardingCriterion\": [{\"cbc:AwardingCriterionTypeCode\": {\"@listName\": \"award-criterion-type\", \"#text\": \"quality\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"65\"}}, {\"cbc:AwardingCriterionTypeCode\": {\"@listName\": \"award-criterion-type\", \"#text\": \"price\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"35\"}}]}}, \"cac:AppealTerms\": {\"cac:PresentationPeriod\": {\"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Dans les documents du marché\"}}, \"cac:AppealInformationParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0003\"}}, \"cac:AppealReceiverParty\": {\"cac:PartyIdentification\": {\"cbc:ID\": \"ORG-0003\"}}}}, \"cac:TenderingProcess\": {\"cbc:GovernmentAgreementConstraintIndicator\": \"true\", \"cac:AuctionTerms\": {\"cbc:AuctionConstraintIndicator\": \"false\"}, \"cac:FrameworkAgreement\": {\"cac:SubsequentProcessTenderRequirement\": {\"cbc:Name\": \"buyer-categories\"}}, \"cac:ContractingSystem\": [{\"cbc:ContractingSystemTypeCode\": {\"@listName\": \"framework-agreement\", \"#text\": \"fa-wo-rc\"}}, {\"cbc:ContractingSystemTypeCode\": {\"@listName\": \"dps-usage\", \"#text\": \"none\"}}]}, \"cac:ProcurementProject\": {\"cbc:Name\": {\"@languageID\": \"FRA\", \"#text\": \"Acquisition et intégration d’une solution Informatique de gestion des risques (SIGR) au niveau du Groupe AG2R LA MONDIALE\"}, \"cbc:Description\": {\"@languageID\": \"FRA\", \"#text\": \"Acquisition et intégration d’une solution Informatique de gestion des risques (SIGR) au niveau du Groupe AG2R LA MONDIALE\"}, \"cbc:ProcurementTypeCode\": {\"@listName\": \"contract-nature\", \"#text\": \"services\"}, \"cac:MainCommodityClassification\": {\"cbc:ItemClassificationCode\": {\"@listName\": \"cpv\", \"#text\": \"72000000\"}}, \"cac:RealizedLocation\": {\"cac:Address\": {\"cbc:Region\": \"anyw\"}}, \"cac:PlannedPeriod\": {\"cbc:DurationMeasure\": {\"@unitCode\": \"YEAR\", \"#text\": \"1\"}}}}, \"cac:TenderResult\": {\"cbc:AwardDate\": \"2000-01-01Z\"}}}}",
+  "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-96683"
+}

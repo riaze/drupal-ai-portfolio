@@ -220,8 +220,8 @@ Phases read left to right on the top row, then continue on the second row. Diamo
 **Client approval**
 
 - [ ] Spec v0.1 approved, Phase 0 may start
-- [ ] Gate 0 approved
-- [ ] Gate 1 approved
+- [x] Gate 0 approved
+- [x] Gate 1 approved
 - [ ] Gate 2 approved
 - [ ] Gate 3 approved
 - [ ] Gate 4 approved
@@ -238,7 +238,7 @@ Three items need a client decision before Phase 2; the rest have a planned fallb
 | R-01 | Claude API credit: subscription does not cover API billing | AI phase blocked | Client adds a small API credit (5 EUR cap) or demo runs on pre-computed results only. **Decision needed before Phase 3** | Client |
 | R-02 | Hosting for the public demo is not chosen | Phase 7 blocked | Client names the host (VPS or PHP hosting from the existing subscription) or free options are researched. **Decision needed before Phase 7** | Client |
 | R-03 | BOAMP API fields are inconsistent (string JSON, eForms) | Import bugs | Normaliser with fixtures; unparseable notices flagged | Developer |
-| R-04 | Notices contain personal contact data | RGPD breach | Whitelist import, drop contact fields, never send them to the LLM (LEG-02) | Developer |
+| R-04 | Notices contain personal contact data | RGPD breach | Whitelist import, drop contact fields, never send them to the LLM (LEG-02). Emails and phone numbers in free text are scrubbed; a person's name written inside free text cannot be detected reliably (accepted residual risk) | Developer |
 | R-06 | Drupal module versions vs Drupal 10 or 11 | Install friction | Check compatibility at install; prefer Drupal 11 unless a module blocks | Developer |
 | R-07 | One week is tight for 8 phases | Scope slip | Priority order: M requirements first; S and C items are cut before M | PM |
 | R-08 | Competing free services already exist | Looks redundant | Position as a portfolio showcase, not a product | PM |
@@ -246,7 +246,7 @@ Three items need a client decision before Phase 2; the rest have a planned fallb
 
 ## 11. Decision log and change requests
 
-Eight decisions are recorded; the change request table is empty and starts at version 0.2.
+Eleven decisions are recorded; one change request (CR-01) is approved.
 
 **Decision log**
 
@@ -260,9 +260,12 @@ Eight decisions are recorded; the change request table is empty and starts at ve
 | 2026-11-30 | Project name: TenderPilot AI. This spec is v1; roadmap-tenderpilot.md is the long-term vision | Client |
 | 2026-11-30 | Drupal 11 (existing site already on 11.4, PHP 8.3) | PM |
 | 2026-11-30 | Database: MariaDB 11.8 (MySQL-compatible), not PostgreSQL. This overrides the PostgreSQL line in roadmap-tenderpilot.md. A vector store for RAG (e.g. pgvector) can be added later as a separate service | Client |
+| 2026-12-01 | D-02: notice selection = BOAMP descriptors 163 and 186, then keep if any CPV starts with 72 or the notice has no CPV; drop if it has CPV codes and none is 72 (see CR-01) | Client |
+| 2026-12-01 | D-03: a rectification is imported as its own tender with notice type "Rectificatif" | Client |
+| 2026-12-01 | D-04: award results are imported as "Avis d'attribution"; the award winner (`titulaire`) is never stored | Client |
 
 **Change requests**
 
 | ID | Date | Change | Impact on scope, time, budget | Status |
 | --- | --- | --- | --- | --- |
-| CR-01 |  |  |  |  |
+| CR-01 | 2026-12-01 | FR-01 "CPV 72 only" becomes the D-02 rule: MAPA notices rarely carry a CPV code, and the API cannot filter on CPV | Scope: more notices (780 candidates for 90 days, 536 kept), no time or budget impact | Approved |

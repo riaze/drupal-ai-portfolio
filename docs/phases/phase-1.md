@@ -96,9 +96,11 @@ cannot express:
 - Update docs/architecture.md "Overview" table: Tender content type → in place.
 
 ## Gate 1 acceptance
-- [ ] Fresh `make setup` installs the site with the Tender type and modules
-- [ ] Fields match the table above exactly (names, types, cardinality)
-- [ ] No personal-data field (NoPersonalDataTest passes)
-- [ ] `make lint`, `make test`, `make config-check` pass; CI green on the PR
-- [ ] Creating a Tender by hand in the admin works; a duplicate notice ID is
+- [x] Fresh `make setup` installs the site with the Tender type and modules
+- [x] Fields match the table above exactly (names, types, cardinality)
+- [x] No personal-data field (NoPersonalDataTest passes)
+- [x] `make lint`, `make test`, `make config-check` pass; CI green on the PR
+- [x] Creating a Tender by hand in the admin works; a duplicate notice ID is
       refused
+
+Gate 1 closed 2026-12-01 (merged as PR #4).

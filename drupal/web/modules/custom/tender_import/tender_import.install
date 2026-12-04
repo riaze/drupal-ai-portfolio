@@ -1,0 +1,55 @@
+<?php
+
+/**
+ * @file
+ * Install, update and uninstall functions for the TenderPilot Import module.
+ */
+
+declare(strict_types=1);
+
+/**
+ * Implements hook_schema().
+ */
+function tender_import_schema(): array {
+  $schema['tender_import_issue'] = [
+    'description' => 'BOAMP notices that could not be imported. Holds a reason code only, never notice content (LEG-02).',
+    'fields' => [
+      'notice_id' => [
+        'type' => 'varchar_ascii',
+        'length' => 64,
+        'not null' => TRUE,
+        'description' => 'BOAMP notice ID (idweb), or a placeholder when it is missing.',
+      ],
+      'reason' => [
+        'type' => 'varchar_ascii',
+        'length' => 32,
+        'not null' => TRUE,
+        'description' => 'Reason code, see ImportIssueRepository.',
+      ],
+      'first_seen' => [
+        'type' => 'int',
+        'not null' => TRUE,
+        'default' => 0,
+        'description' => 'Unix timestamp of the first failure.',
+      ],
+      'last_seen' => [
+        'type' => 'int',
+        'not null' => TRUE,
+        'default' => 0,
+        'description' => 'Unix timestamp of the latest failure.',
+      ],
+      'count' => [
+        'type' => 'int',
+        'unsigned' => TRUE,
+        'not null' => TRUE,
+        'default' => 1,
+        'description' => 'Number of failures.',
+      ],
+    ],
+    'primary key' => ['notice_id'],
+    'indexes' => [
+      'reason' => ['reason'],
+    ],
+  ];
+  return $schema;
+}

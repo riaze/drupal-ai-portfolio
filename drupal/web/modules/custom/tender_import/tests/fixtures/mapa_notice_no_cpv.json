@@ -1,0 +1,64 @@
+{
+  "idweb": "26-85375",
+  "id": "26_85375",
+  "contractfolderid": null,
+  "objet": "Solution de billetterie pour la visite du monument et les spectacles de la Saline royale d’Arc-et-Senans",
+  "filename": "26-85375",
+  "famille": "MAPA",
+  "code_departement": [
+    "25",
+    "69",
+    "75",
+    "78",
+    "91",
+    "92",
+    "94"
+  ],
+  "code_departement_prestation": null,
+  "famille_libelle": "Marchés <90 k€ (MAPA)",
+  "dateparution": "2026-09-02",
+  "datefindiffusion": "2026-10-08",
+  "datelimitereponse": null,
+  "nomacheteur": "EPCC Saline royale",
+  "titulaire": null,
+  "perimetre": "MAPA",
+  "type_procedure": "PROCEDURE_ADAPTE",
+  "soustype_procedure": null,
+  "procedure_libelle": "Procédure Adaptée",
+  "procedure_categorise": "PROCEDURE_ADAPTE/",
+  "nature": "APPEL_OFFRE",
+  "sousnature": null,
+  "nature_libelle": "Avis de marché",
+  "sousnature_libelle": null,
+  "nature_categorise": "appeloffre/standard",
+  "nature_categorise_libelle": "Avis de marché/",
+  "criteres": null,
+  "marche_public_simplifie": null,
+  "marche_public_simplifie_label": null,
+  "etat": "INITIAL",
+  "descripteur_code": [
+    "186"
+  ],
+  "dc": [
+    "186"
+  ],
+  "descripteur_libelle": [
+    "Logiciel"
+  ],
+  "type_marche": [
+    "SERVICES"
+  ],
+  "type_marche_facette": [
+    "Services"
+  ],
+  "type_avis": [
+    "5",
+    "1"
+  ],
+  "annonce_lie": null,
+  "annonces_anterieures": null,
+  "source_schema": "3.2.5",
+  "gestion": "{\"REFERENCE\": {\"IDWEB\": \"26-85375\", \"TYPE_AVIS\": {\"FAMILLE\": {\"MAPA\": \"\"}, \"PERIMETRE\": {\"MAPA\": \"\"}, \"NATURE\": {\"APPEL_OFFRE\": \"\"}, \"STATUT\": {\"INITIAL\": \"\"}}}, \"INDEXATION\": {\"SCHEMA\": \"3.2.5\", \"NOMORGANISME\": \"EPCC Saline royale\", \"TYPE_PROCEDURE\": {\"PROCEDURE_ADAPTE\": \"\"}, \"DATE_PUBLICATION\": \"2026-09-02\", \"DATE_FIN_DIFFUSION\": \"2026-10-08\", \"DESCRIPTEURS\": {\"DESCRIPTEUR\": {\"CODE\": \"186\", \"LIBELLE\": \"Logiciel\"}}, \"NATURE_MARCHE\": {\"SERVICES\": \"\"}, \"DEP_PUBLICATION\": [\"25\", \"69\", \"75\", \"78\", \"91\", \"92\", \"94\"], \"RESUME_OBJET\": \"Solution de billetterie pour la visite du monument et les spectacles de la Saline royale d’Arc-et-Senans\"}}",
+  "donnees": "{\"MAPA\": {\"organisme\": {\"nom\": \"Jeanne Exemple\", \"mel\": \"contact@example.invalid\", \"tel\": \"+33 1 00 00 00 00\"}, \"initial\": {\"natureMarche\": {\"services\": \"\"}, \"description\": {\"objet\": \"Solution de billetterie pour la visite du monument et les spectacles de la Saline royale d’Arc-et-Senans\"}, \"caracteristiques\": \"\", \"duree\": \"\", \"conditions\": {\"langue\": \"\"}, \"justifications\": \"\", \"criteres\": {\"critereCDC\": \"\"}, \"procedure\": {\"procedureAdaptee\": \"\"}, \"delais\": {\"receptCandidatures\": \"2026-10-08T12:00:00\", \"validite\": {\"nbMois\": \"4\"}}, \"renseignements\": \"\"}}}",
+  "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-85375"
+}
